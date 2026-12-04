@@ -10,5 +10,5 @@ How the final, final2 and adversarial answer keys and the two blind reviews were
   run. `review_mapping*.json` links each review id (R01...) back to its test email.
   Results: `runs/human_review_v1.md` and `runs/human_review_v2.md`.
 
-These scripts were run from a temporary folder, so their paths (the scratchpad and
-`C:\Users\jtaus\Documents\order-assistant`) may need adjusting to rerun them.
+Run them from the repo root, for example `python labeling/build_key.py final labeling/labels_final.py`.
+They find the repo root from their own location.

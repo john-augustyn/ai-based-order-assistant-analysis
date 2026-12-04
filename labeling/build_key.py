@@ -1,7 +1,8 @@
 """Turn hand labels into data/<set>/answer_key.json, and list where the deterministic
 matcher's order list differs from the labels (for review, not for auto-fixing)."""
 import importlib.util, json, sys
-sys.path.insert(0, r"C:\Users\jtaus\Documents\order-assistant")
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # repo root
 sys.stdout.reconfigure(encoding="utf-8")
 import config
 from assistant.orders import OrderBook

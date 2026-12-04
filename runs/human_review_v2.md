@@ -1,6 +1,6 @@
 # Blind human review, round 2 (v2 drafts, 2026-12-04)
 
-The business owner reviewed 30 shuffled drafts from the graded final2 v2 run
+The business owner (played by me, the project author, since Ridgeline is fictional) reviewed 30 shuffled drafts from the graded final2 v2 run
 (`runs/20261204-154516-claude+judge-final2.json`), with no grades shown. Every draft started as
 "Send as is", and the reviewer changed only the ones they would edit. The page is
 `review/v2/index.html`.

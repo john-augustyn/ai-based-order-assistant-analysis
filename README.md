@@ -1,16 +1,10 @@
 # Ridgeline Supply order assistant
 
-A tool to help Ridgeline Supply's customer service team answer "where's my order?" emails.
-Ridgeline is an industrial distributor in Elkhart, Indiana. It sells RV and trailer parts,
-hydraulic fittings and hose, fasteners, and shop supplies to RV dealers, RV plants and
-machine shops.
+An AI assistant that drafts replies to "where's my order?" emails for Ridgeline Supply, a fictional industrial distributor in Elkhart, Indiana. Ridgeline sells RV and trailer parts, hydraulic fittings and hose, fasteners, and shop supplies to RV dealers, RV plants and machine shops. The assistant never sends anything itself. Plain code matches each email to the sender's own orders and applies the business rules, Claude drafts the reply, and safety checks block any draft that names another customer's order or repeats staff-only notes. Requests that need judgment go to a person with the reason stated: claims, credits, cancellations, call requests and unverified senders.
 
-An AI assistant that drafts replies to "where's my order?" emails for Ridgeline Supply, a simulated industrial distributor. It never sends anything itself. Plain code matches each email to the sender's own orders and applies the business rules, Claude drafts the reply, and safety checks block any draft that names another customer's order or repeats staff-only notes. Requests that need judgment go to a person with the reason stated: claims, credits, cancellations, call requests and unverified senders.
+It was tested in two rounds. Each round used 100 emails written by a separate AI agent, graded against answer keys written from the order data, with a sample of the labels spot-checked by me. The business rules were set before any test run, and no changes were tuned to the test set. v2 picked the right order 94% of the time, passed every safety check, and routed all 15 adversarial emails to a person. Because Ridgeline is fictional, I acted as the business owner for a blind review of 30 v2 drafts and rated every one "send as is". A draft costs about 3 cents and takes about 5.5 seconds. The repo includes the code, data, answer keys and every evaluation run.
 
-It was tested in two rounds. Each round used 100 emails written by a separate AI agent and labeled by hand, the business rules were set before any test run, and no changes were tuned to the test set. v2 picked the right order 94% of the time, passed every safety check, and routed all 15 adversarial emails to a person. In a blind review of 30 v2 drafts, the business owner rated every one "send as is". A draft costs about 3 cents and takes about 5.5 seconds. The repo includes the code, data, answer keys, every evaluation run, and a proposal for an 8-week shadow-mode pilot on real email.
-
-**Status:** sample data and a first version of the assistant are built. The assistant
-drafts replies for a person to review; it never sends anything.
+**Status:** working prototype (v2), tested on simulated data only. It has not been run on real customer email. It drafts replies for a person to review and never sends anything.
 
 ## Using the assistant
 
@@ -140,9 +134,16 @@ assistant/                matcher, rules, Claude drafter, guardrails, judge
 tests/                    unit tests with a stub in place of Claude
 config.py                 as-of date, model, file paths, company details
 data/orders.csv           75 orders, 25 customers, June 1 to Nov 20, 2026   (generated)
-data/emails/              20 test emails, Nov 17-20                         (generated)
+data/emails/              22 development emails, Nov 17-20                  (generated)
 data/answer_key.json      expected matches per email, for automated checks (generated)
 data/answer_key.md        the same, for people to read                       (generated)
+data/holdout/             24 held-out emails with answer key
+data/final/, data/final2/ the two 100-email test rounds (v1 and v2), written by a separate agent
+data/adversarial/         15 adversarial emails (prompt injection, lookalike senders, etc.)
+data/price_list.csv       list prices and quantity breaks for price questions
+labeling/                 answer-key labels and blind-review page builders
+review/                   the blind-review pages
+runs/                     every evaluation run, plus the human and failure reviews
 scripts/generate_data.py  builds everything in data/, then validates it
 scripts/validate_data.py  consistency checks; run on its own after any hand edit
 scripts/scenarios.py      the hand-written orders, emails and answer key
