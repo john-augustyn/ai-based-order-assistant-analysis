@@ -1,6 +1,6 @@
 # Blind human review of 30 drafts (2026-12-04)
 
-The reviewer rated 30 shuffled drafts without seeing any grades: 27 from the graded final v1 run
+The reviewer (me, the project author, acting as the business owner since Ridgeline is fictional) rated 30 shuffled drafts without seeing any grades: 27 from the graded final v1 run
 (`runs/20261204-003128-claude+judge-final.json`) and 3 from the graded adversarial v1 run.
 Blocked drafts were left out. The page is `review/index.html`. The mapping from review id to
 email is in the session scratchpad.

@@ -1,6 +1,7 @@
 """Print emails of a set compactly next to the order facts they're about (for labeling)."""
 import json, sys
-sys.path.insert(0, r"C:\Users\jtaus\Documents\order-assistant")
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # repo root
 sys.stdout.reconfigure(encoding="utf-8")
 import config
 from assistant.orders import OrderBook

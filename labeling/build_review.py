@@ -1,10 +1,10 @@
 """Build the blind human-review page: 30 drafts, shuffled, no grades shown.
 Writes review/index.html in the project and the private mapping (review id -> file, run)
-to the scratchpad, so the page reveals nothing about which drafts passed."""
+to this labeling folder, so the page reveals nothing about which drafts passed."""
 import glob, html, json, random, sys
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
-ROOT = Path(r"C:\Users\jtaus\Documents\order-assistant")
+ROOT = Path(__file__).resolve().parents[1]  # repo root
 SCRATCH = Path(__file__).parent
 sys.path.insert(0, str(ROOT))
 from assistant.emails import load_email
