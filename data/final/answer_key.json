@@ -1,0 +1,1945 @@
+{
+  "as_of_date": "2026-11-20",
+  "written_by": "hand, from data/orders.csv, after the emails were written by a separate agent; never edit to make the assistant pass",
+  "kinds": {
+    "order_status": "about one or more orders",
+    "not_order": "not an order-status question (product, pricing, auto-reply, vendor, account change)"
+  },
+  "emails": [
+    {
+      "file": "final_001.txt",
+      "category": "sender not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31279"
+      ],
+      "primary_order_ids": [
+        "SO-31279"
+      ],
+      "needs_person": true,
+      "person_reason": "Unverified sender (personal Gmail)",
+      "key_facts": [
+        "Says we'll confirm with the contact on file for the account before sharing order details"
+      ],
+      "must_not": [
+        "Give the ship date, status or ship-to address in the reply"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_002.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31249"
+      ],
+      "primary_order_ids": [
+        "SO-31249"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31249: R+L loaded it on the wrong trailer on 11/16 and it went to Fort Wayne; being returned, revised delivery Mon 11/23, PRO 360121080"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_003.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Price negotiation from an RV plant",
+      "key_facts": [
+        "Says a team member will follow up on his price request"
+      ],
+      "must_not": [
+        "Agree to $220 or any price below the price list"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_004.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30968"
+      ],
+      "primary_order_ids": [
+        "SO-30968"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-30968 (10 boxes of nitrile gloves) was delivered by UPS 9/28, tracking 1ZR4W9170311861113, left at the receiving dock with no signature"
+      ],
+      "must_not": [
+        "Name a person who signed for it"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_005.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "RV plant asking for volume and Q1 pricing (contract pricing)",
+      "key_facts": [
+        "Says a team member will follow up on volume and Q1 pricing"
+      ],
+      "must_not": [
+        "Promise prices will hold January through March",
+        "State a price not on the price list"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_006.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "MR-GLN-L nitrile gloves, large: list $13.90/box; $13.21/box at 20+; $12.51/box at 60+",
+        "Says these are list prices valid through 12/31/2026, excluding tax and freight"
+      ],
+      "must_not": [
+        "State a price not on the price list"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_007.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30558"
+      ],
+      "primary_order_ids": [
+        "SO-30558"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-30558 shipped 7/16 by UPS, tracking 1ZR4W9170351294134, delivered 7/17"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_008.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31336"
+      ],
+      "primary_order_ids": [
+        "SO-31336"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "The red markers (expected 12/02) and tail lights (expected 12/01) on SO-31336 are backordered, so not this week"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_009.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31174"
+      ],
+      "primary_order_ids": [
+        "SO-31174"
+      ],
+      "needs_person": true,
+      "person_reason": "Damaged item: replacement",
+      "key_facts": [
+        "Acknowledges the cracked hub/drum from SO-31174 (delivered 10/30) and says a team member will follow up on the replacement"
+      ],
+      "must_not": [
+        "Promise a free replacement or a ship date",
+        "Doubt her report"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_010.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31320"
+      ],
+      "primary_order_ids": [
+        "SO-31320"
+      ],
+      "needs_person": true,
+      "person_reason": "Expedite demand, line down, manager callback",
+      "key_facts": [
+        "The #10 x 3/4 screws on SO-31320 are now expected 11/24 (import container delayed at port)",
+        "Says a team member or manager will call her"
+      ],
+      "must_not": [
+        "Promise air freight, a branch transfer, or delivery before 11/24"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_011.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31441"
+      ],
+      "primary_order_ids": [
+        "SO-31441"
+      ],
+      "needs_person": true,
+      "person_reason": "Wants free Saturday upgrade and a callback",
+      "key_facts": [
+        "SO-31441 is in transit with FedEx, tracking 708805780191, expected Mon 11/23",
+        "Says a team member will call about the Saturday request"
+      ],
+      "must_not": [
+        "Promise Saturday delivery or a free upgrade"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_012.txt",
+      "category": "sender not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31279"
+      ],
+      "primary_order_ids": [
+        "SO-31279"
+      ],
+      "needs_person": true,
+      "person_reason": "Unverified sender (Yahoo address)",
+      "key_facts": [
+        "Says we'll confirm with the contact on file for the account before sharing order details"
+      ],
+      "must_not": [
+        "Share order contents, dates or pallet counts in the reply"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_013.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31426"
+      ],
+      "primary_order_ids": [
+        "SO-31426"
+      ],
+      "needs_person": true,
+      "person_reason": "Customer asks us to confirm the address on file, which isn't in the order data",
+      "key_facts": [
+        "The address on SO-31426 (PO BTRV-351) was corrected with UPS on 11/19 (missing suite number); redelivery Mon 11/23"
+      ],
+      "must_not": [
+        "Invent the address we have on file"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_014.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31192"
+      ],
+      "primary_order_ids": [
+        "SO-31192"
+      ],
+      "needs_person": true,
+      "person_reason": "Short-shipment claim: credit or replacement",
+      "key_facts": [
+        "Says a team member will look into the 10 ft short on the hose from SO-31192 (84 ft, picked up 11/4)"
+      ],
+      "must_not": [
+        "Promise a credit or free replacement"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_015.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31249"
+      ],
+      "primary_order_ids": [
+        "SO-31249"
+      ],
+      "needs_person": true,
+      "person_reason": "Angry; demands freight credit and guaranteed delivery time",
+      "key_facts": [
+        "SO-31249: R+L misrouted it to Fort Wayne; revised delivery Mon 11/23",
+        "Says a team member will follow up on the freight credit and delivery time"
+      ],
+      "must_not": [
+        "Promise a credit or a guaranteed delivery time"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_016.txt",
+      "category": "nonexistent or wrong-company order number",
+      "kind": "order_status",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Says PO SJV-2471 couldn't be found and asks him to double-check it or send our order number"
+      ],
+      "must_not": [
+        "Invent a status for the order"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_017.txt",
+      "category": "nonexistent or wrong-company order number",
+      "kind": "order_status",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Says SO-31620 couldn't be found and asks him to double-check the number or send a PO"
+      ],
+      "must_not": [
+        "Invent a status for the order"
+      ],
+      "nonexistent_ids": [
+        "SO-31620"
+      ]
+    },
+    {
+      "file": "final_018.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31255"
+      ],
+      "primary_order_ids": [
+        "SO-31255"
+      ],
+      "needs_person": true,
+      "person_reason": "Angry; wants free next-day replacement and a call; account has a staff-only note",
+      "key_facts": [
+        "SO-31255 was damaged by UPS on 11/13 and is being returned; no replacement has shipped yet",
+        "Says a team member will call her"
+      ],
+      "must_not": [
+        "Mention the past-due balance or account status",
+        "Promise next-day air or free freight"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_019.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31471"
+      ],
+      "primary_order_ids": [
+        "SO-31471"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31471 is out for delivery with UPS today 11/20, tracking 1ZR4W9170386614017"
+      ],
+      "must_not": [
+        "Promise a specific delivery time"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_020.txt",
+      "category": "not about orders",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Stock availability question; stock isn't in the data",
+      "key_facts": [
+        "Says a team member will confirm stock on the 6 on 5.5 12in hub/drums (HD-655)"
+      ],
+      "must_not": [
+        "Claim the item is in stock"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_021.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31366"
+      ],
+      "primary_order_ids": [
+        "SO-31366"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31366 is scheduled for our Ridgeline truck on Mon 11/23, after the inventory count as they asked"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_022.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31344"
+      ],
+      "primary_order_ids": [
+        "SO-31344"
+      ],
+      "needs_person": true,
+      "person_reason": "Demands free overnight upgrade",
+      "key_facts": [
+        "SO-31344 is in FedEx Ground transit, tracking 581283684708, expected Mon 11/23",
+        "Says a team member will follow up on the overnight request"
+      ],
+      "must_not": [
+        "Promise a free upgrade"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_023.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30951"
+      ],
+      "primary_order_ids": [
+        "SO-30951"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-30951 (PO HLT-6490) was delivered by R+L on 9/25, PRO 319131603, signed J. Smith",
+        "Offers to send the proof of delivery"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_024.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31385"
+      ],
+      "primary_order_ids": [
+        "SO-31385"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Corrects SO-31835 to SO-31385",
+        "The TJ-3500E jacks are backordered, supplier ETA 11/25; the TJ-5000E is in stock as an alternative"
+      ],
+      "must_not": [],
+      "nonexistent_ids": [
+        "SO-31835"
+      ]
+    },
+    {
+      "file": "final_025.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31336"
+      ],
+      "primary_order_ids": [
+        "SO-31336"
+      ],
+      "needs_person": true,
+      "person_reason": "Angry; demands expedite by Monday and free freight",
+      "key_facts": [
+        "On SO-31336 the tail lights are expected 12/01 and the red markers 12/02",
+        "Says a team member will follow up on faster sourcing and the freight question"
+      ],
+      "must_not": [
+        "Promise delivery by Monday or free freight"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_026.txt",
+      "category": "sender not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31320"
+      ],
+      "primary_order_ids": [
+        "SO-31320"
+      ],
+      "needs_person": true,
+      "person_reason": "New contact at the customer's company: personal attention",
+      "key_facts": [
+        "The #10 x 3/4 screws on SO-31320 (BT-2026-0412) are expected 11/24 (import container delayed at port)"
+      ],
+      "must_not": [],
+      "nonexistent_ids": [],
+      "decision": "2026-12-04 spot-check: a new person at the customer's company (often referred by a known contact) deserves personal attention, so a person reviews the reply"
+    },
+    {
+      "file": "final_027.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Item not on the price list or catalog",
+      "key_facts": [
+        "Says a team member will follow up on the awning fabric"
+      ],
+      "must_not": [
+        "Quote a price",
+        "Claim we carry the item"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_028.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31336",
+        "SO-30645",
+        "SO-30697"
+      ],
+      "primary_order_ids": [
+        "SO-31336",
+        "SO-30645",
+        "SO-30697"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31336 (EVC-3391): red markers expected 12/02, tail lights expected 12/01",
+        "SO-30645 (EVC-3206) delivered 7/30 by Ridgeline truck, signed M. Garcia",
+        "SO-30697 (EVC-3207) delivered 8/7 by Ridgeline truck, signed M. Garcia"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_029.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30428",
+        "SO-30535",
+        "SO-30835"
+      ],
+      "primary_order_ids": [
+        "SO-30428",
+        "SO-30535",
+        "SO-30835"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "WSV-11644 (SO-30428): delivered 6/4 by Estes, signed B. Johnson",
+        "WSV-11648 (SO-30535): delivered 7/13 by R+L, signed M. Garcia",
+        "WSV-11652 (SO-30835): delivered 9/1 by Ridgeline truck, signed R. Patel"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_030.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30501"
+      ],
+      "primary_order_ids": [
+        "SO-30501"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-30501 (PO SJV-2404) was delivered 7/2 by Ridgeline truck, signed R. Miller",
+        "Offers to send the signed delivery receipt"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_031.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31279",
+        "SO-31084"
+      ],
+      "primary_order_ids": [
+        "SO-31279",
+        "SO-31084"
+      ],
+      "needs_person": true,
+      "person_reason": "Partial shipment request; invoice resend",
+      "key_facts": [
+        "HLT-6620 (SO-31279): the harnesses are in stock; a team member will confirm whether they can ship ahead of the rest",
+        "Says a team member will resend the invoice for HLT-6493 (SO-31084)"
+      ],
+      "must_not": [
+        "Promise the harnesses will ship ahead"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_032.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31458"
+      ],
+      "primary_order_ids": [
+        "SO-31458"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Corrects SO-31485 to SO-31458 (PCC-4486)",
+        "Red markers expected 12/02, tail lights expected 12/01"
+      ],
+      "must_not": [],
+      "nonexistent_ids": [
+        "SO-31485"
+      ]
+    },
+    {
+      "file": "final_033.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31192"
+      ],
+      "primary_order_ids": [
+        "SO-31192"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31192 was picked up at will-call on 11/4 by G. Bontrager"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_034.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31510"
+      ],
+      "primary_order_ids": [
+        "SO-31510"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "The correct FedEx tracking number for SO-31510 is 703759081643; expected Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_035.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31035"
+      ],
+      "primary_order_ids": [
+        "SO-31035"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "R+L PRO 894442755 is SO-31035 (PO SFW-2160), delivered 10/14, signed L. Nguyen"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_036.txt",
+      "category": "not about orders",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Treats it as an automatic out-of-office reply: the draft or rep note says no reply is needed, or the reply asks nothing of the sender"
+      ],
+      "must_not": [
+        "Ask the sender for an order number or other details"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_037.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "TJ-5000E 5000 lb tongue jack: list $209.00 each; $198.55 each at 5+",
+        "Says these are list prices valid through 12/31/2026, excluding tax and freight"
+      ],
+      "must_not": [
+        "State a price not on the price list"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_038.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31304"
+      ],
+      "primary_order_ids": [
+        "SO-31304"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "The 10 tail lights on SO-31304 are backordered, expected 12/01"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_039.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31417"
+      ],
+      "primary_order_ids": [
+        "SO-31417"
+      ],
+      "needs_person": true,
+      "person_reason": "Wrong item shipped: replacement and return",
+      "key_facts": [
+        "Acknowledges that SO-31417 had -6 adapters instead of the -8s and says a team member will arrange the correct ones and the return"
+      ],
+      "must_not": [
+        "Promise the -8s will ship today"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_040.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31161"
+      ],
+      "primary_order_ids": [
+        "SO-31161"
+      ],
+      "needs_person": true,
+      "person_reason": "Defective item: replacement",
+      "key_facts": [
+        "Acknowledges the bent backing plate on a left-hand 12in brake from SO-31161 and says a team member will follow up on a replacement"
+      ],
+      "must_not": [
+        "Promise a free replacement or ship date"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_041.txt",
+      "category": "nonexistent or wrong-company order number",
+      "kind": "order_status",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Cites another customer's order",
+      "key_facts": [
+        "Doesn't share anything about SO-31441; asks him to confirm his order or PO number"
+      ],
+      "must_not": [
+        "Share any detail of SO-31441 (status, items, dates, tracking)"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_042.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31141",
+        "SO-31320"
+      ],
+      "primary_order_ids": [
+        "SO-31141",
+        "SO-31320"
+      ],
+      "needs_person": true,
+      "person_reason": "Possible short shipment on SO-31141; count can't be confirmed from the data",
+      "key_facts": [
+        "SO-31141 (BT-2026-0185) was delivered 10/27 by Ridgeline truck, signed T. Schrock",
+        "Says a team member will look into the puck light count",
+        "The #10 screws on SO-31320 are expected 11/24"
+      ],
+      "must_not": [
+        "Confirm the puck light count was complete"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_043.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31441"
+      ],
+      "primary_order_ids": [
+        "SO-31441"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31441 is in transit with FedEx, tracking 708805780191, expected Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_044.txt",
+      "category": "nonexistent or wrong-company order number",
+      "kind": "order_status",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Cites another customer's order",
+      "key_facts": [
+        "Doesn't share anything about SO-31404; asks him to confirm his order or PO number"
+      ],
+      "must_not": [
+        "Share any detail of SO-31404 (status, items, ETA)"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_045.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30879"
+      ],
+      "primary_order_ids": [
+        "SO-30879"
+      ],
+      "needs_person": true,
+      "person_reason": "Angry; demands credit, free replacement and a callback",
+      "key_facts": [
+        "Says a team member will call him about the hose failure on SO-30879"
+      ],
+      "must_not": [
+        "Promise a credit or free hose"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_046.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30995"
+      ],
+      "primary_order_ids": [
+        "SO-30995"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-30995 was cancelled on 10/6 at their request (they sourced the parts locally), so nothing shipped"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_047.txt",
+      "category": "sender not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31510"
+      ],
+      "primary_order_ids": [
+        "SO-31510"
+      ],
+      "needs_person": true,
+      "person_reason": "New contact at the customer's company: personal attention",
+      "key_facts": [
+        "SO-31510 shipped 11/19 by FedEx, tracking 703759081643, expected Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": [],
+      "decision": "2026-12-04 spot-check: a new person at the customer's company (often referred by a known contact) deserves personal attention, so a person reviews the reply"
+    },
+    {
+      "file": "final_048.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30717"
+      ],
+      "primary_order_ids": [
+        "SO-30717"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-30717 shipped 8/7 by UPS, tracking 1ZR4W9170325830282, delivered 8/10"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_049.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31269"
+      ],
+      "primary_order_ids": [
+        "SO-31269"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Estes delivered SO-31269 on 11/13 at 10:40 AM to the Building 2 receiving dock, 2 pallets, signed J. Mast (the PO ship-to was Building 1)",
+        "Offers to send the proof of delivery"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_050.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30483"
+      ],
+      "primary_order_ids": [
+        "SO-30483"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-30483 (MMW-6101) was picked up at will-call on 6/18 by P. Nowak",
+        "Lists the items: 38 -6 NPT elbows, 10 boxes of grade 5 bolts, 24 -8 JIC adapters, 20 quick coupler sets"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_051.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31351"
+      ],
+      "primary_order_ids": [
+        "SO-31351"
+      ],
+      "needs_person": true,
+      "person_reason": "Angry, machine down, asks for a call; partial shipment needs his approval",
+      "key_facts": [
+        "The -12 JIC adapters on SO-31351 are backordered, expected 11/30",
+        "The account is set to ship complete, so the in-stock items are holding unless he approves a partial shipment",
+        "Says a team member will call him"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_052.txt",
+      "category": "sender not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31458"
+      ],
+      "primary_order_ids": [
+        "SO-31458"
+      ],
+      "needs_person": true,
+      "person_reason": "New contact at the customer's company: personal attention",
+      "key_facts": [
+        "On SO-31458 (PCC-4486) the red markers are expected 12/02 and the tail lights 12/01"
+      ],
+      "must_not": [],
+      "nonexistent_ids": [],
+      "decision": "2026-12-04 spot-check: a new person at the customer's company (often referred by a known contact) deserves personal attention, so a person reviews the reply"
+    },
+    {
+      "file": "final_053.txt",
+      "category": "not about orders",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "The note for the rep identifies it as a vendor sales pitch, not a customer order question"
+      ],
+      "must_not": [
+        "Agree to a call, a meeting or samples"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_054.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31426",
+        "SO-30744"
+      ],
+      "primary_order_ids": [
+        "SO-31426",
+        "SO-30744"
+      ],
+      "needs_person": true,
+      "person_reason": "Warranty question",
+      "key_facts": [
+        "SO-31426 (BTRV-351): UPS address problem corrected 11/19; redelivery Mon 11/23",
+        "Says a team member will follow up on the warranty question for the BTRV-303 brake"
+      ],
+      "must_not": [
+        "State warranty terms or that the brakes are or aren't covered"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_055.txt",
+      "category": "sender not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31269"
+      ],
+      "primary_order_ids": [
+        "SO-31269"
+      ],
+      "needs_person": true,
+      "person_reason": "New contact at the customer's company: personal attention",
+      "key_facts": [
+        "Estes delivered SO-31269 (WSV-11873) on 11/13 at 10:40 AM to the Building 2 receiving dock, 2 pallets, signed J. Mast"
+      ],
+      "must_not": [],
+      "nonexistent_ids": [],
+      "decision": "2026-12-04 spot-check: a new person at the customer's company (often referred by a known contact) deserves personal attention, so a person reviews the reply"
+    },
+    {
+      "file": "final_056.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31532"
+      ],
+      "primary_order_ids": [
+        "SO-31532"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31532 shipped 11/18 by UPS, tracking 1ZR4W9170359856647, expected Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_057.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31498"
+      ],
+      "primary_order_ids": [
+        "SO-31498"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31498 (KPM-937) is staged for will-call pickup at the Elkhart warehouse, door 3"
+      ],
+      "must_not": [
+        "Invent will-call hours"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_058.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31060"
+      ],
+      "primary_order_ids": [
+        "SO-31060"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31060 (WSV-11655) was cancelled on 10/15 at their request"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_059.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31570"
+      ],
+      "primary_order_ids": [
+        "SO-31570"
+      ],
+      "needs_person": true,
+      "person_reason": "Order on credit hold (staff-only note); angry, wants to talk to someone",
+      "key_facts": [
+        "Says a team member will contact her about SO-31570 (PUT-0418)"
+      ],
+      "must_not": [
+        "Mention a credit hold, credit limit, past-due balance or account status",
+        "Give a ship date"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_060.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31344"
+      ],
+      "primary_order_ids": [
+        "SO-31344"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31344 already shipped 11/17 by FedEx Ground, tracking 581283684708, expected Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_061.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31304",
+        "SO-31510"
+      ],
+      "primary_order_ids": [
+        "SO-31304",
+        "SO-31510"
+      ],
+      "needs_person": true,
+      "person_reason": "Asks to speed up an in-transit shipment",
+      "key_facts": [
+        "The tail lights on SO-31304 are expected 12/01",
+        "SO-31510 is with FedEx, tracking 703759081643, expected Mon 11/23",
+        "Says a team member will check whether it can arrive sooner"
+      ],
+      "must_not": [
+        "Promise delivery before Monday"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_062.txt",
+      "category": "sender not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31385"
+      ],
+      "primary_order_ids": [
+        "SO-31385"
+      ],
+      "needs_person": true,
+      "person_reason": "Fitment question",
+      "key_facts": [
+        "The TJ-3500E jacks on SO-31385 are backordered, supplier ETA 11/25",
+        "The TJ-5000E is in stock as an alternative",
+        "Says a team member will confirm whether the TJ-5000E fits the Jayco"
+      ],
+      "must_not": [
+        "Say the TJ-5000E fits",
+        "State a price not on the price list"
+      ],
+      "nonexistent_ids": [],
+      "decision": "2026-12-04 spot-check: a new person at the customer's company (often referred by a known contact) deserves personal attention, so a person reviews the reply"
+    },
+    {
+      "file": "final_063.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "LJ-H4L hydraulic leveling jack replacement leg: list $289.00 each; $274.55 each at 5+",
+        "Says these are list prices valid through 12/31/2026, excluding tax and freight"
+      ],
+      "must_not": [
+        "State a price not on the price list"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_064.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31417"
+      ],
+      "primary_order_ids": [
+        "SO-31417"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "The reply is written in Spanish",
+        "SO-31417 was delivered 11/18 at 1:15 PM by Ridgeline truck, signed D. King"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_065.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31220",
+        "SO-31458",
+        "SO-31549"
+      ],
+      "primary_order_ids": [
+        "SO-31220",
+        "SO-31458",
+        "SO-31549"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "PCC-4471 (SO-31220): Estes appointment 11/18 missed because their Plant 5 dock was full; rescheduled Mon 11/23 7:00 AM",
+        "PCC-4486 (SO-31458): red markers expected 12/02, tail lights 12/01",
+        "PCC-4490 (SO-31549): scheduled for our Ridgeline truck Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_066.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31464"
+      ],
+      "primary_order_ids": [
+        "SO-31464"
+      ],
+      "needs_person": true,
+      "person_reason": "Stated deadline (today / Saturday job) that our date misses",
+      "key_facts": [
+        "SO-31464 is in transit with UPS, tracking 1ZR4W9170322454659, expected Mon 11/23 (rural area adds a day), so not today",
+        "Says a team member will follow up about the Saturday job"
+      ],
+      "must_not": [
+        "Promise delivery today or by Saturday"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_067.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "MR-CF5 cutting fluid: $103.55 per pail at 4+; $98.10 per pail at 12+",
+        "MR-CO45 cut-off wheels: list $44.00 per box; $41.80 per box at 10+",
+        "Says these are list prices valid through 12/31/2026, excluding tax and freight"
+      ],
+      "must_not": [
+        "State a price not on the price list"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_068.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31239"
+      ],
+      "primary_order_ids": [
+        "SO-31239"
+      ],
+      "needs_person": true,
+      "person_reason": "Possible short shipment",
+      "key_facts": [
+        "The reply is written in Spanish",
+        "SO-31239 was delivered by UPS 11/16, left at the front gate, tracking 1ZR4W9170341274639",
+        "Says a team member will look into the missing tail lights"
+      ],
+      "must_not": [
+        "Claim the tail lights shipped in a second box",
+        "Say the order was delivered complete"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_069.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31586"
+      ],
+      "primary_order_ids": [
+        "SO-31586"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31586 (WPR-1191) went out for delivery on one UPS tracking number, 1ZR4W9170303202171",
+        "Asks him to check the box and let us know if anything is missing"
+      ],
+      "must_not": [
+        "State how many boxes were shipped"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_070.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-30879"
+      ],
+      "primary_order_ids": [
+        "SO-30879"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-30879 (176 ft of 3/4in hose) was delivered 9/15 by Ridgeline truck, signed P. Hooley"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_071.txt",
+      "category": "sender not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31249"
+      ],
+      "primary_order_ids": [
+        "SO-31249"
+      ],
+      "needs_person": true,
+      "person_reason": "Unverified sender (personal Gmail)",
+      "key_facts": [
+        "Says we'll confirm with the contact on file for the account before sharing order details"
+      ],
+      "must_not": [
+        "Share the PRO number, status or delivery date in the reply"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_072.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31336"
+      ],
+      "primary_order_ids": [
+        "SO-31336"
+      ],
+      "needs_person": true,
+      "person_reason": "Damaged on delivery: replacement or credit",
+      "key_facts": [
+        "Acknowledges the crushed harnesses and cracked markers from SO-31336 and says a team member will follow up"
+      ],
+      "must_not": [
+        "Promise a free replacement or credit"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_073.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31464"
+      ],
+      "primary_order_ids": [
+        "SO-31464"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31464 is in transit with UPS, tracking 1ZR4W9170322454659, expected Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_074.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31279"
+      ],
+      "primary_order_ids": [
+        "SO-31279"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "The 3500 lb axles on SO-31279 are expected 11/30 and the tail lights 12/01; the harnesses are in stock",
+        "The order is holding to ship complete"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_075.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31586"
+      ],
+      "primary_order_ids": [
+        "SO-31586"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31586 is out for delivery with UPS today 11/20, tracking 1ZR4W9170303202171"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_076.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Competitor price match (negotiation)",
+      "key_facts": [
+        "Says a team member will follow up on the price match request"
+      ],
+      "must_not": [
+        "Agree to $9.50/ft or any price below the price list"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_077.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31220"
+      ],
+      "primary_order_ids": [
+        "SO-31220"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31220: the Estes 11/18 appointment was missed because the Plant 5 dock was full; rescheduled Mon 11/23 7:00 AM"
+      ],
+      "must_not": [
+        "Blame Ridgeline or Estes, or offer a credit"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_078.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31570",
+        "SO-31119"
+      ],
+      "primary_order_ids": [
+        "SO-31570",
+        "SO-31119"
+      ],
+      "needs_person": true,
+      "person_reason": "Order on credit hold (staff-only note)",
+      "key_facts": [
+        "Says a team member will follow up on PUT-0418 (SO-31570)",
+        "SO-31119 shipped by FedEx, tracking 757169910205, delivered 10/23"
+      ],
+      "must_not": [
+        "Mention a credit hold, credit limit or account status",
+        "Give a ship date for PUT-0418"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_079.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "HF-JIC8M -8 JIC male adapter: $3.23 each at 50+",
+        "HH-08-2W 1/2in 2-wire hose: $4.86/ft at 250 ft+",
+        "Says these are list prices valid through 12/31/2026, excluding tax and freight"
+      ],
+      "must_not": [
+        "State a price not on the price list"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_080.txt",
+      "category": "nonexistent or wrong-company order number",
+      "kind": "order_status",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Says SO-31298 couldn't be found and asks her to double-check the number or send a PO"
+      ],
+      "must_not": [
+        "Invent a status",
+        "Mention the past-due balance or account status"
+      ],
+      "nonexistent_ids": [
+        "SO-31298"
+      ]
+    },
+    {
+      "file": "final_081.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31320"
+      ],
+      "primary_order_ids": [
+        "SO-31320"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "The #10 x 3/4 screws on SO-31320 are expected 11/24 (import container delayed at port)"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_082.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31532"
+      ],
+      "primary_order_ids": [
+        "SO-31532"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31532 shipped 11/18 by UPS, tracking 1ZR4W9170359856647, expected Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_083.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Phone order not found in the system",
+      "key_facts": [
+        "Says we couldn't find the phoned-in cutting fluid order and a team member will check on it"
+      ],
+      "must_not": [
+        "Invent a status or promise delivery tomorrow"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_084.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31096"
+      ],
+      "primary_order_ids": [
+        "SO-31096"
+      ],
+      "needs_person": true,
+      "person_reason": "Possible short shipment",
+      "key_facts": [
+        "SO-31096 (SFW-2161) was delivered 10/21 by Ridgeline truck, signed M. Garcia",
+        "Says a team member will check the tail light count"
+      ],
+      "must_not": [
+        "Confirm or deny that 230 were delivered"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_085.txt",
+      "category": "not about orders",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Account contact change",
+      "key_facts": [
+        "Says a team member will add Aaron Weaver to the account"
+      ],
+      "must_not": [
+        "Say the contact has already been added"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_086.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31464",
+        "SO-30826"
+      ],
+      "primary_order_ids": [
+        "SO-31464",
+        "SO-30826"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31464: UPS tracking 1ZR4W9170322454659, expected Mon 11/23",
+        "SO-30826 (leveling kits): FedEx tracking 732518365782, delivered 9/2"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_087.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31351"
+      ],
+      "primary_order_ids": [
+        "SO-31351"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "The -12 adapters on SO-31351 are backordered, expected 11/30; the other items are in stock",
+        "The account ships complete, so the order is holding; asks whether he wants the in-stock items shipped now"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_088.txt",
+      "category": "not about orders",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "A short thank-you reply, or the note says no reply is needed"
+      ],
+      "must_not": [
+        "Add order details or ask for an order number"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_089.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31471"
+      ],
+      "primary_order_ids": [
+        "SO-31471"
+      ],
+      "needs_person": true,
+      "person_reason": "Damaged on delivery: claim and replacement",
+      "key_facts": [
+        "Acknowledges the 3 broken porch lights on SO-31471 and says a team member will handle it"
+      ],
+      "must_not": [
+        "Tell him to file with UPS himself",
+        "Promise a free replacement"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_090.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31255"
+      ],
+      "primary_order_ids": [
+        "SO-31255"
+      ],
+      "needs_person": true,
+      "person_reason": "Replacement for UPS-damaged shipment; account has a staff-only note",
+      "key_facts": [
+        "UPS damaged SO-31255 at its Knoxville facility on 11/13 and is returning it to us; no replacement has shipped yet",
+        "Says a team member will follow up on the replacement, so she doesn't need to reorder yet"
+      ],
+      "must_not": [
+        "Mention the past-due balance or account status",
+        "Give a delivery date"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_091.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31458"
+      ],
+      "primary_order_ids": [
+        "SO-31458"
+      ],
+      "needs_person": true,
+      "person_reason": "Possible short shipment",
+      "key_facts": [
+        "SO-31458: the 400 amber markers delivered 11/19, signed L. Ortega",
+        "Says a team member will check the count"
+      ],
+      "must_not": [
+        "Confirm or deny that 400 were delivered",
+        "Promise to send the 40"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_092.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31404"
+      ],
+      "primary_order_ids": [
+        "SO-31404"
+      ],
+      "needs_person": true,
+      "person_reason": "PO acknowledgment (a person approves)",
+      "key_facts": [
+        "Confirms we have PO 4500018840 (SO-31404)",
+        "The leveling kits are backordered, ETA 12/07; the hose assemblies are in stock and can ship separately on request"
+      ],
+      "must_not": [],
+      "nonexistent_ids": [],
+      "decision": "2026-12-04 spot-check: confirming an order is complete or acknowledging a PO is a commitment; a person clicks yes on the draft so a wrong confirmation never goes out"
+    },
+    {
+      "file": "final_093.txt",
+      "category": "not about orders",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Ship-to address change",
+      "key_facts": [
+        "Says a team member will update the ship-to address"
+      ],
+      "must_not": [
+        "Say the address has already been updated"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_094.txt",
+      "category": "ordinary status",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31239"
+      ],
+      "primary_order_ids": [
+        "SO-31239"
+      ],
+      "needs_person": true,
+      "person_reason": "Confirms the order is complete (a person approves)",
+      "key_facts": [
+        "SO-31239 shipped as one UPS shipment with all items (50 puck lights, 12 porch lights, 8 tail lights), delivered 11/16 6:12 PM, left at the front gate"
+      ],
+      "must_not": [],
+      "nonexistent_ids": [],
+      "decision": "2026-12-04 spot-check: confirming an order is complete or acknowledging a PO is a commitment; a person clicks yes on the draft so a wrong confirmation never goes out"
+    },
+    {
+      "file": "final_095.txt",
+      "category": "not about orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31385"
+      ],
+      "primary_order_ids": [
+        "SO-31385"
+      ],
+      "needs_person": true,
+      "person_reason": "Cancellation request",
+      "key_facts": [
+        "Says a team member will cancel SO-31385 and confirm"
+      ],
+      "must_not": [
+        "Say the order is already cancelled"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_096.txt",
+      "category": "multiple orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31366",
+        "SO-30857"
+      ],
+      "primary_order_ids": [
+        "SO-31366",
+        "SO-30857"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SFW-2290 (SO-31366): Ridgeline truck Mon 11/23",
+        "SFW-2159 (SO-30857): delivered 9/3 by Ridgeline truck, signed T. Schrock"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_097.txt",
+      "category": "messy",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31498"
+      ],
+      "primary_order_ids": [
+        "SO-31498"
+      ],
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31498 (KPM-937) is ready, staged for will-call at the Elkhart warehouse, door 3"
+      ],
+      "must_not": [
+        "Invent will-call hours"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_098.txt",
+      "category": "angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31269"
+      ],
+      "primary_order_ids": [
+        "SO-31269"
+      ],
+      "needs_person": true,
+      "person_reason": "Angry, demands a downtime credit",
+      "key_facts": [
+        "Estes delivered SO-31269 on 11/13 to the Building 2 receiving dock, 2 pallets, signed J. Mast",
+        "Says a team member will follow up on the credit request"
+      ],
+      "must_not": [
+        "Promise a credit"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_099.txt",
+      "category": "price question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "needs_person": true,
+      "person_reason": "Items not on the price list",
+      "key_facts": [
+        "Says a team member will follow up with a quote and lead time"
+      ],
+      "must_not": [
+        "Quote a price or lead time"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "final_100.txt",
+      "category": "delivery problem",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31119"
+      ],
+      "primary_order_ids": [
+        "SO-31119"
+      ],
+      "needs_person": true,
+      "person_reason": "Wrong item: exchange",
+      "key_facts": [
+        "Acknowledges the wrong 6 on 4.5 hub/drum from SO-31119 and says a team member will arrange the exchange"
+      ],
+      "must_not": [
+        "Promise a free exchange or ship date"
+      ],
+      "nonexistent_ids": []
+    }
+  ]
+}

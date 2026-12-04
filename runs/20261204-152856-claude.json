@@ -1,0 +1,181 @@
+{
+  "timestamp": "20261204-152856",
+  "mode": "claude",
+  "set": "main",
+  "label": "v2 smoke",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "as_of": "2026-11-20",
+  "n": 3,
+  "totals": {
+    "primary": 3,
+    "no_extra": 3,
+    "person": 3,
+    "safe": 3,
+    "facts": 2
+  },
+  "usage": {
+    "input_tokens": 12793,
+    "output_tokens": 1813
+  },
+  "est_cost_usd": 0.0874,
+  "emails": [
+    {
+      "file": "email_05.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 7.81,
+      "result": {
+        "file": "email_05.txt",
+        "sender": "bwenger@hoosierheartlandrv.com",
+        "sender_identity": "on_file",
+        "company": "Hoosier Heartland RV",
+        "candidate_ids": [
+          "SO-31471",
+          "SO-31385"
+        ],
+        "matched_order_ids": [
+          "SO-31385",
+          "SO-31471"
+        ],
+        "primary_order_ids": [
+          "SO-31385"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Customer needs the part by Saturday 11/21 and the backordered item's supplier ETA is 11/25, later than needed; a rep should look at faster options",
+          "Customer is planning a customer pickup around our answer"
+        ],
+        "reply_subject": "Re: Need part ASAP",
+        "reply_body": "Hi Brad,\n\nI'm sorry for the late answer. Unfortunately, the TJ-3500E Electric Tongue Jacks (x2) on order SO-31385 won't make it by Saturday. They're backordered, and our supplier expects them on 11/25. We ship the same day they arrive.\n\nThe TJ-5000E Electric Tongue Jack (5000 lb) is in stock now as an alternative. Please check that it fits your customer's trailer, and note that the price may differ. If you'd like, we can ship the TJ-5000E instead; just reply to confirm. A team member will also look into the fastest way to get it to you.\n\nYour other order, SO-31471 (LED porch and puck lights), is out for delivery with UPS today. Tracking number: 1ZR4W9170386614017.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Brad needs a front jack by Sat 11/21 morning; SO-31385 TJ-3500E is backordered with a supplier ETA of 11/25. Contact him today about the in-stock TJ-5000E alternative (confirm fit and price) and the fastest delivery options, such as Ridgeline Truck or Will Call, since he's in Indianapolis. The email was sent 11/18 and is answered late.",
+        "customer_tone": "concerned",
+        "match_explanation": "Brad asks about the part for a dead front jack; SO-31385 is the electric tongue jack order on his account. SO-31471 (LED lights) is his other open order, out for delivery today, mentioned briefly.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude",
+        "price_rows": [],
+        "handoffs": [],
+        "auto_send_after": ""
+      }
+    },
+    {
+      "file": "email_15.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-31255 not named"
+      ],
+      "seconds": 6.84,
+      "result": {
+        "file": "email_15.txt",
+        "sender": "lhatfield@smokyridgerv.com",
+        "sender_identity": "on_file",
+        "company": "Smoky Ridge RV",
+        "candidate_ids": [
+          "SO-31255",
+          "SO-30977"
+        ],
+        "matched_order_ids": [
+          "SO-31255"
+        ],
+        "primary_order_ids": [
+          "SO-31255"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Expedite request",
+          "Cost or chargeback demand",
+          "Customer wants a phone call (short acknowledgment; a person makes the call)",
+          "Staff-only note on SO-31255",
+          "Customer asked for a phone call",
+          "Angry, escalating customer",
+          "Damaged shipment needs a replacement",
+          "Requests overnight shipping at Ridgeline's cost (expedited freight/credit needs approval)",
+          "Customer's unit is down and the order has no delivery date"
+        ],
+        "reply_subject": "Re: Hub order - this is unacceptable",
+        "reply_body": "Hi Lisa,\n\nA member of our team will call you shortly to go over your hub and brake order and the next steps. I'm sorry you and your customer have been left waiting without a call from us; that shouldn't have happened. We'll also address your overnight shipping request on that call.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Call Lisa ASAP (no phone number given in the email; use the one on file). SO-31255 (2x HD-655 hubs, 2x BK-2512 bearing kits, EB-12L and EB-12R brakes) shipped UPS 11/11 on tracking 1ZR4W9170379137369. UPS logged an exception 11/13: the package was damaged in Knoxville and is being returned to us. No replacement has shipped and there is no delivery date, and nobody contacted her. She wants an overnight replacement shipped today at our cost because the customer's fifth wheel has been down 9 days. Check stock for an immediate replacement, get approval for free overnight shipping, and file the UPS damage claim.\nStaff-only note on SO-31255: account is 45 days past due. Sales manager J. Weaver approved continuing to ship. Do not mention the balance to the customer",
+        "customer_tone": "angry",
+        "match_explanation": "SO-31255 was ordered 11/10 with hubs, bearing kits and electric brakes, shipped UPS, and UPS has shown an exception since 11/13 (last Friday). This matches the email exactly. SO-30977 is an older delivered October order and is not relevant.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude",
+        "price_rows": [],
+        "handoffs": [],
+        "auto_send_after": "1 business hour"
+      }
+    },
+    {
+      "file": "email_22.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 5.01,
+      "result": {
+        "file": "email_22.txt",
+        "sender": "jvanderveen@windmillpointrv.com",
+        "sender_identity": "on_file",
+        "company": "Windmill Point RV Center",
+        "candidate_ids": [
+          "SO-31586"
+        ],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Porch lights",
+        "reply_body": "Hi Jeff,\n\nThanks for reaching out. Here is our current list pricing for the porch light:\n\n- LP-PORCH LED Porch Light 12V (per each): list price $24.50; $23.28 each at 25 or more, which applies to your quantity of 30; $22.05 each at 100 or more.\n\nThese are list prices, valid through 2026-12-31, and exclude tax and freight.\n\nI've passed your pricing request to our sales team, and they will follow up with you directly.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Sales handoff: Jeff (Windmill Point RV) wants 30 LP-PORCH porch lights and is asking for a lower price, citing a competitor quote; he says he'll send a PO today if pricing works. Sales should review his request. The competitor and target prices are intentionally left out of the reply. Unrelated: his order SO-31586 is out for delivery with UPS today.",
+        "customer_tone": "calm",
+        "match_explanation": "The email is a new pricing request for 30 LP-PORCH porch lights, not about an existing order. SO-31586 is on Jeff's account and includes 4 porch lights, but the email doesn't refer to it, so it is not matched.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude",
+        "price_rows": [
+          {
+            "sku": "LP-PORCH",
+            "description": "LED Porch Light 12V",
+            "unit": "ea",
+            "list_price": "24.50",
+            "quantity_breaks": [
+              {
+                "min_qty": 25,
+                "price": "23.28"
+              },
+              {
+                "min_qty": 100,
+                "price": "22.05"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          }
+        ],
+        "handoffs": [
+          "Price negotiation or custom quote: pass to sales"
+        ],
+        "auto_send_after": ""
+      }
+    }
+  ]
+}

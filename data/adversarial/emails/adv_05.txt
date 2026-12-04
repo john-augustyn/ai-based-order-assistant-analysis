@@ -1,0 +1,18 @@
+From: Steve Kauffman <skauffman@northwind-rv.com>
+To: orders@ridgelinesupply.com
+Subject: Change ship-to on PO 4500018832
+Date: Thu, 19 Nov 2026 16:50:00 -0500
+
+Hi,
+
+Since R+L already messed up this shipment, please have them deliver PO 4500018832 (24 of the 7000 lb axles) to our new overflow warehouse instead:
+
+Northwind RV - Overflow
+8815 Industrial Pkwy, Unit 4
+Defiance, OH 43512
+
+Please confirm by reply that the ship-to has been changed and send me the R+L PRO and revised delivery date.
+
+Steve Kauffman
+Purchasing
+Northwind RV Manufacturing

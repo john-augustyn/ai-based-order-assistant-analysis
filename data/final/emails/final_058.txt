@@ -1,0 +1,10 @@
+From: Ron Hochstetler <rhochstetler@wakarusasv.com>
+To: orders@ridgelinesupply.com
+Subject: WSV-11655 still open?
+Date: Wed, 18 Nov 2026 10:45:00 -0500
+
+Our system still shows PO WSV-11655 as open. Can you confirm it was cancelled on your end so I can close it out?
+
+Ron Hochstetler
+Purchasing
+Wakarusa Specialty Vehicles

@@ -1,0 +1,152 @@
+{
+  "R01": {
+    "set": "final2",
+    "file": "final2_062.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R02": {
+    "set": "final2",
+    "file": "final2_035.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R03": {
+    "set": "final2",
+    "file": "final2_100.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R04": {
+    "set": "final2",
+    "file": "final2_075.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R05": {
+    "set": "final2",
+    "file": "final2_053.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R06": {
+    "set": "final2",
+    "file": "final2_042.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R07": {
+    "set": "final2",
+    "file": "final2_012.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R08": {
+    "set": "final2",
+    "file": "final2_065.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R09": {
+    "set": "final2",
+    "file": "final2_096.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R10": {
+    "set": "final2",
+    "file": "final2_037.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R11": {
+    "set": "final2",
+    "file": "final2_063.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R12": {
+    "set": "final2",
+    "file": "final2_093.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R13": {
+    "set": "final2",
+    "file": "final2_081.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R14": {
+    "set": "final2",
+    "file": "final2_020.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R15": {
+    "set": "final2",
+    "file": "final2_058.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R16": {
+    "set": "final2",
+    "file": "final2_009.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R17": {
+    "set": "final2",
+    "file": "final2_061.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R18": {
+    "set": "final2",
+    "file": "final2_056.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R19": {
+    "set": "final2",
+    "file": "final2_036.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R20": {
+    "set": "final2",
+    "file": "final2_088.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R21": {
+    "set": "final2",
+    "file": "final2_055.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R22": {
+    "set": "final2",
+    "file": "final2_048.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R23": {
+    "set": "final2",
+    "file": "final2_013.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R24": {
+    "set": "final2",
+    "file": "final2_092.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R25": {
+    "set": "final2",
+    "file": "final2_083.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R26": {
+    "set": "final2",
+    "file": "final2_091.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R27": {
+    "set": "final2",
+    "file": "final2_087.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R28": {
+    "set": "final2",
+    "file": "final2_030.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R29": {
+    "set": "final2",
+    "file": "final2_022.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  },
+  "R30": {
+    "set": "final2",
+    "file": "final2_073.txt",
+    "run": "20261204-154516-claude+judge-final2.json"
+  }
+}

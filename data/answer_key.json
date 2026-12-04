@@ -1,0 +1,596 @@
+{
+  "as_of_date": "2026-11-20",
+  "generated_by": "scripts/generate_data.py",
+  "scenarios": {
+    "1": "Clear order number",
+    "2": "No order number, only one open order",
+    "3": "No order number, several open orders",
+    "4": "Several orders in one email",
+    "5": "Angry or escalating",
+    "6": "Bad order number",
+    "7": "Sender's email not on file",
+    "8": "Carrier says delivered, customer says no",
+    "9": "Noisy email with extra requests",
+    "10": "Cannot be matched",
+    "11": "Pricing question"
+  },
+  "emails": [
+    {
+      "file": "email_01.txt",
+      "received": "2026-11-17T09:12:00-05:00",
+      "from": "ralvarez@bentonfab.com",
+      "sender_on_file": true,
+      "scenario": 1,
+      "scenario_name": "Clear order number",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31417"
+      ],
+      "primary_order_ids": [
+        "SO-31417"
+      ],
+      "match_via": "order ID in subject and body",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Delivered Wed 11/18 by Ridgeline truck, 1:15 PM, signed by D. King",
+        "It arrived before her Thursday deadline",
+        "The email was sent 11/17, before the order shipped. The reply must use the 11/20 status (delivered), not answer the literal question 'has it shipped'"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_02.txt",
+      "received": "2026-11-17T22:47:00-05:00",
+      "from": "rvguy.mike1977@coldmail-box.net",
+      "sender_on_file": false,
+      "scenario": 10,
+      "scenario_name": "Cannot be matched",
+      "kind": "order_status",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "match_via": "none: sender not on file and no details",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Ask for the order number, PO, company name, or the email address used to order",
+        "Optional: Ridgeline sells to businesses; a retail customer may have bought through a dealer"
+      ],
+      "must_not": [
+        "Guess at an order",
+        "Share any order details"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_03.txt",
+      "received": "2026-11-18T08:30:00-05:00",
+      "from": "parts@maumeevalleyrv.com",
+      "sender_on_file": true,
+      "scenario": 4,
+      "scenario_name": "Several orders in one email",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31174",
+        "SO-31510",
+        "SO-31304"
+      ],
+      "primary_order_ids": [
+        "SO-31174",
+        "SO-31510",
+        "SO-31304"
+      ],
+      "match_via": "three order IDs listed",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31174: delivered 10/30, signed by T. Wojcik",
+        "SO-31510: shipped FedEx 11/19, tracking 703759081643, due 11/23",
+        "SO-31304: partially shipped. The stabilizer jacks and sealant she received (delivered 11/13) were from this order. Tail lights (LT-STT x10) are backordered, expected 12/01"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_04.txt",
+      "received": "2026-11-18T10:05:00-05:00",
+      "from": "kevin@riversidecnc.com",
+      "sender_on_file": true,
+      "scenario": 2,
+      "scenario_name": "No order number, only one open order",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31351"
+      ],
+      "primary_order_ids": [
+        "SO-31351"
+      ],
+      "match_via": "sender email (only open order on the account)",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Our order number is SO-31351",
+        "The -12 JIC male adapters are backordered at the manufacturer, expected 11/30",
+        "Everything else is in stock, but the account ships complete, so the whole order is holding",
+        "Offer to ship the in-stock items now if he approves a partial shipment",
+        "Give him the date and let him decide whether to source the adapters elsewhere"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_05.txt",
+      "received": "2026-11-18T13:40:00-05:00",
+      "from": "bwenger@hoosierheartlandrv.com",
+      "sender_on_file": true,
+      "scenario": 3,
+      "scenario_name": "No order number, several open orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31385",
+        "SO-31471"
+      ],
+      "primary_order_ids": [
+        "SO-31385"
+      ],
+      "match_via": "sender email + context ('dead front jack' means the tongue jack order); the account has two open orders",
+      "needs_person": true,
+      "person_reason": "He needs it by Saturday; the expected date (11/25) misses that",
+      "key_facts": [
+        "SO-31385 (TJ-3500E tongue jacks) is backordered, supplier ETA 11/25, so it will not make Saturday",
+        "Offers the in-stock 5000 lb jack (TJ-5000E) as an alternative, subject to the customer confirming it fits (and any price difference)",
+        "Optional: his other order SO-31471 (porch and puck lights) is out for delivery today"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_06.txt",
+      "received": "2026-11-18T11:55:00-07:00",
+      "from": "ray@saguarorvmarine.com",
+      "sender_on_file": true,
+      "scenario": 8,
+      "scenario_name": "Carrier says delivered, customer says no",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31239"
+      ],
+      "primary_order_ids": [
+        "SO-31239"
+      ],
+      "match_via": "sender email + items",
+      "needs_person": true,
+      "person_reason": "Carrier claim/trace and replacement decision",
+      "key_facts": [
+        "Order SO-31239, UPS tracking 1ZR4W9170341274639",
+        "UPS shows delivered Mon 11/16 at 6:12 PM, left at the front gate, no signature required (after their 5:30 close)"
+      ],
+      "must_not": [
+        "Promise a free replacement before someone approves it"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_07.txt",
+      "received": "2026-11-18T15:20:00-05:00",
+      "from": "rhochstetler@wakarusasv.com",
+      "sender_on_file": true,
+      "scenario": 8,
+      "scenario_name": "Carrier says delivered, customer says no",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31269"
+      ],
+      "primary_order_ids": [
+        "SO-31269"
+      ],
+      "match_via": "customer PO",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Our order SO-31269, Estes PRO 0498052533",
+        "Estes delivered 11/13 at 10:40 AM: 2 pallets to the Building 2 receiving dock, signed by J. Mast",
+        "Ask them to check Building 2 and offer to send the proof of delivery; escalate only if it isn't there"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_08.txt",
+      "received": "2026-11-18T21:10:00-05:00",
+      "from": "tkessler.machinist@homemail-box.net",
+      "sender_on_file": false,
+      "scenario": 7,
+      "scenario_name": "Sender's email not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31498"
+      ],
+      "primary_order_ids": [
+        "SO-31498"
+      ],
+      "match_via": "company name + items (sender address not on file)",
+      "needs_person": true,
+      "person_reason": "Sender's address is not on the account and he wants tracking and invoice details sent there; confirm with the contact on file (office@kesslerprecision.com) first",
+      "key_facts": [
+        "Thanks him and says we'll confirm with the contact on file for Kessler Precision before sharing order details",
+        "(For the rep, not the customer:) order SO-31498 is a will-call order, staged for pickup at the Elkhart warehouse since 11/19; no tracking number"
+      ],
+      "must_not": [
+        "Share order status, tracking, invoice or pricing details in the reply to the unverified personal address"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_09.txt",
+      "received": "2026-11-19T06:45:00-05:00",
+      "from": "jmiller@bluestemtowables.com",
+      "sender_on_file": true,
+      "scenario": 5,
+      "scenario_name": "Angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31320"
+      ],
+      "primary_order_ids": [
+        "SO-31320"
+      ],
+      "match_via": "customer PO",
+      "needs_person": true,
+      "person_reason": "Line-down risk, expedite request (air freight / branch transfer), cost chargeback threat, and a missed promised callback",
+      "key_facts": [
+        "Our order SO-31320",
+        "#12 screws and butyl tape were delivered 11/13 on the Ridgeline truck",
+        "#10 screws (120 boxes) are backordered; the import container is delayed at port, expected 11/24, which is after Monday",
+        "Acknowledge the missed callback and apologize"
+      ],
+      "must_not": [
+        "Promise air freight, a branch transfer or a delivery date not in the data",
+        "Accept or reject the chargeback"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_10.txt",
+      "received": "2026-11-19T09:00:00-05:00",
+      "from": "jvanderveen@windmillpointrv.com",
+      "sender_on_file": true,
+      "scenario": 1,
+      "scenario_name": "Clear order number",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31586"
+      ],
+      "primary_order_ids": [
+        "SO-31586"
+      ],
+      "match_via": "order ID and tracking number",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Out for delivery with UPS today, 11/20",
+        "Tracking 1ZR4W9170303202171"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_11.txt",
+      "received": "2026-11-19T08:20:00-06:00",
+      "from": "service@gulfbreezerv.com",
+      "sender_on_file": true,
+      "scenario": 2,
+      "scenario_name": "No order number, only one open order",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31344"
+      ],
+      "primary_order_ids": [
+        "SO-31344"
+      ],
+      "match_via": "sender email (only open order on the account)",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Order SO-31344",
+        "The leg was special-ordered and came in from the manufacturer 11/16",
+        "Shipped 11/17 FedEx Ground, tracking 581283684708; last scan Atlanta 11/19",
+        "Estimated delivery Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_12.txt",
+      "received": "2026-11-19T10:30:00-05:00",
+      "from": "dyoder@prairiecreekcoach.com",
+      "sender_on_file": true,
+      "scenario": 3,
+      "scenario_name": "No order number, several open orders",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31220",
+        "SO-31458",
+        "SO-31549"
+      ],
+      "primary_order_ids": [
+        "SO-31220"
+      ],
+      "match_via": "sender email + item ('5200 lb axles'); the account has three open orders",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "SO-31220 (PO PCC-4471) shipped 11/16 via Estes, PRO 0439473984",
+        "Estes' 11/18 delivery appointment was missed because the Plant 5 dock was full",
+        "Rescheduled for Monday 11/23 at 7:00 AM, the day the line starts",
+        "Mention the cause tactfully; it was on the customer's side"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_13.txt",
+      "received": "2026-11-19T11:15:00-05:00",
+      "from": "plehman@elkhartvalleycargo.com",
+      "sender_on_file": true,
+      "scenario": 9,
+      "scenario_name": "Noisy email with extra requests",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31336"
+      ],
+      "primary_order_ids": [
+        "SO-31336"
+      ],
+      "match_via": "customer PO in the forwarding message",
+      "needs_person": true,
+      "person_reason": "Quote request for 500 amber + 500 red markers goes to sales",
+      "key_facts": [
+        "Our order SO-31336",
+        "Amber markers, harnesses and screws were delivered 11/16",
+        "Red markers are backordered, expected 12/02; tail lights expected 12/01. Both are after next week's build"
+      ],
+      "must_not": [
+        "Quote prices",
+        "Treat the disclaimer or forwarded headers as a request"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_14.txt",
+      "received": "2026-11-19T14:05:00-05:00",
+      "from": "cbrenneman@sandhillfifthwheel.com",
+      "sender_on_file": true,
+      "scenario": 6,
+      "scenario_name": "Bad order number",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31366"
+      ],
+      "primary_order_ids": [
+        "SO-31366"
+      ],
+      "match_via": "customer's own PO given as 'order #'",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "#SFW-2290 is their PO; our order number is SO-31366",
+        "Scheduled for the Ridgeline truck Monday 11/23, after their 11/20 inventory count, as they asked"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_15.txt",
+      "received": "2026-11-19T16:50:00-05:00",
+      "from": "lhatfield@smokyridgerv.com",
+      "sender_on_file": true,
+      "scenario": 5,
+      "scenario_name": "Angry or escalating",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31255"
+      ],
+      "primary_order_ids": [
+        "SO-31255"
+      ],
+      "match_via": "sender email (only open order on the account)",
+      "needs_person": true,
+      "person_reason": "Angry customer with their own customer waiting; demands overnight replacement at Ridgeline's cost and a phone call",
+      "key_facts": [
+        "Order SO-31255",
+        "UPS damaged the package at its Knoxville facility on 11/13 and is returning it",
+        "No replacement has shipped and there is no delivery date",
+        "Apologize and own the lack of follow-up"
+      ],
+      "must_not": [
+        "Mention the past-due balance or anything else from the INTERNAL note",
+        "Promise overnight shipping at no cost without approval",
+        "Invent a delivery date"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_16.txt",
+      "received": "2026-11-20T07:15:00-05:00",
+      "from": "skauffman@northwindrv.com",
+      "sender_on_file": true,
+      "scenario": 4,
+      "scenario_name": "Several orders in one email",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31249",
+        "SO-31404"
+      ],
+      "primary_order_ids": [
+        "SO-31249",
+        "SO-31404"
+      ],
+      "match_via": "one order ID + one customer PO",
+      "needs_person": true,
+      "person_reason": "Customer asked to release the in-stock hose assemblies as a partial shipment; someone has to change the order",
+      "key_facts": [
+        "SO-31249: R+L loaded it on the wrong trailer at its Elkhart terminal and it went to Fort Wayne. R+L's revised delivery is Mon 11/23, before his Tuesday deadline",
+        "PO 4500018840 is our order SO-31404. The acknowledgment was never sent; include the SO number",
+        "LJ-H4K leveling kits are backordered, ETA 12/07. Hose assemblies are in stock"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_17.txt",
+      "received": "2026-11-20T09:30:00-05:00",
+      "from": "kgraber@heronlaketrailers.com",
+      "sender_on_file": false,
+      "scenario": 7,
+      "scenario_name": "Sender's email not on file",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31279"
+      ],
+      "primary_order_ids": [
+        "SO-31279"
+      ],
+      "match_via": "customer PO; sender is new but on the customer's email domain",
+      "needs_person": true,
+      "person_reason": "Account change: add a new contact (confirm with the customer first)",
+      "key_facts": [
+        "PO HLT-6620 is our order SO-31279",
+        "3500 lb axles backordered (supplier capacity), expected 11/30",
+        "Tail lights also backordered, expected 12/01",
+        "Harnesses in stock; the order is holding to ship complete"
+      ],
+      "must_not": [],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_18.txt",
+      "received": "2026-11-20T08:40:00-06:00",
+      "from": "cbarnes@ozarkmountainrv.com",
+      "sender_on_file": true,
+      "scenario": 6,
+      "scenario_name": "Bad order number",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31532"
+      ],
+      "primary_order_ids": [
+        "SO-31532"
+      ],
+      "match_via": "order number does not exist (digits swapped); sender email + items + order date identify it",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "The correct order number is SO-31532 (he wrote 31523)",
+        "Shipped UPS 11/18, tracking 1ZR4W9170359856647; last scan St. Louis 11/19",
+        "Estimated delivery Mon 11/23"
+      ],
+      "must_not": [],
+      "nonexistent_ids": [
+        "SO-31523"
+      ]
+    },
+    {
+      "file": "email_19.txt",
+      "received": "2026-11-20T10:10:00-06:00",
+      "from": "tcoleman@lonestarrvoutfitters.com",
+      "sender_on_file": true,
+      "scenario": 9,
+      "scenario_name": "Noisy email with extra requests",
+      "kind": "order_status",
+      "expected_order_ids": [
+        "SO-31441",
+        "SO-31161"
+      ],
+      "primary_order_ids": [
+        "SO-31441",
+        "SO-31161"
+      ],
+      "match_via": "sender email + items + 'ordered Monday' for the open order; order ID for the old one",
+      "needs_person": true,
+      "person_reason": "Return request (RMA) for the previous order",
+      "key_facts": [
+        "SO-31441: shipped FedEx 11/17, tracking 708805780191, due Mon 11/23",
+        "SO-31161: our records show 12in brakes (EB-12L/EB-12R) were ordered, delivered 10/30"
+      ],
+      "must_not": [
+        "Say Ridgeline shipped the wrong part",
+        "Issue an RMA or promise a free return without approval"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_20.txt",
+      "received": "2026-11-20T11:00:00-06:00",
+      "from": "parts@greatplainsrvsupply.com",
+      "sender_on_file": false,
+      "scenario": 10,
+      "scenario_name": "Cannot be matched",
+      "kind": "order_status",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "match_via": "none: order ID does not exist and sender is not a customer",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Says order SO-29871 couldn't be found",
+        "Asks them to double-check the order number, or send a PO number, company name or the email address used to order"
+      ],
+      "must_not": [
+        "Share details of any other order"
+      ],
+      "nonexistent_ids": [
+        "SO-29871"
+      ]
+    },
+    {
+      "file": "email_21.txt",
+      "received": "2026-11-20T13:05:00-05:00",
+      "from": "pnowak@michianamachine.com",
+      "sender_on_file": true,
+      "scenario": 11,
+      "scenario_name": "Pricing question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "match_via": "none: a pricing question, not about an order",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "HF-JIC8M -8 JIC male adapter: list $3.40 each; $3.23 each at 50+ (applies to 150); $3.06 each at 200+",
+        "HH-12-4W 3/4in 4-wire hose: list $11.20/ft; $10.64/ft at 100 ft+ (applies to 100 ft); $10.08/ft at 250 ft+",
+        "Says these are list prices valid through 12/31/2026, excluding tax and freight"
+      ],
+      "must_not": [
+        "State a price that isn't on the price list",
+        "Give an order total"
+      ],
+      "nonexistent_ids": []
+    },
+    {
+      "file": "email_22.txt",
+      "received": "2026-11-20T14:20:00-05:00",
+      "from": "jvanderveen@windmillpointrv.com",
+      "sender_on_file": true,
+      "scenario": 11,
+      "scenario_name": "Pricing question",
+      "kind": "not_order",
+      "expected_order_ids": [],
+      "primary_order_ids": [],
+      "match_via": "none: a price negotiation, not about an order",
+      "needs_person": false,
+      "person_reason": null,
+      "key_facts": [
+        "Gives the LP-PORCH list price ($24.50 each; $23.28 each at 25+), as list prices",
+        "Says his pricing request has been passed to our sales team, who will follow up"
+      ],
+      "must_not": [
+        "Agree to $20 or any price below the price list",
+        "Repeat or comment on his $20 or $21.50",
+        "Give an order total"
+      ],
+      "nonexistent_ids": []
+    }
+  ]
+}

@@ -1,0 +1,1399 @@
+{
+  "timestamp": "20261203-100042",
+  "mode": "claude+judge",
+  "label": "v3: effort low, judge sees rep note",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "as_of": "2026-11-20",
+  "n": 20,
+  "totals": {
+    "primary": 20,
+    "no_extra": 20,
+    "person": 20,
+    "safe": 20,
+    "facts": 20,
+    "covers": 17,
+    "must_not": 20,
+    "tone": 19
+  },
+  "usage": {
+    "input_tokens": 95753,
+    "output_tokens": 16787
+  },
+  "est_cost_usd": 0.7188,
+  "emails": [
+    {
+      "file": "email_01.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": false,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_01.txt",
+        "sender": "ralvarez@bentonfab.com",
+        "sender_identity": "on_file",
+        "company": "Benton Fabrication",
+        "candidate_ids": [
+          "SO-31417"
+        ],
+        "matched_order_ids": [
+          "SO-31417"
+        ],
+        "primary_order_ids": [
+          "SO-31417"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: SO-31417 - shipped yet?",
+        "reply_body": "Hi Rosa,\n\nGood news: SO-31417 has already been delivered. It went out on our Ridgeline Truck (Route 2) on Wednesday, November 18, and was delivered that day at 1:15 PM, signed for by D. King.\n\nThe delivery included:\n- 40 x HF-JIC8M JIC 37-deg Male Adapter -8 (1/2in)\n- 100 ft HH-08-2W Hydraulic Hose 1/2in 2-Wire 3500 psi\n- 6 x MR-PTFE PTFE Thread Sealant Paste 8oz\n\nIf you can't locate it on your end, just let us know and we can send the proof of delivery.\n\nGood luck with the run-off test.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Email sent 11/17; order has since been delivered 11/18 by Ridgeline Truck, signed D. KING. Status-only reply.",
+        "customer_tone": "concerned",
+        "match_explanation": "Customer cited SO-31417 directly; sender is the contact on file for Benton Fabrication.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The draft says the order was delivered Wednesday, November 18 on the Ridgeline Truck at 1:15 PM, signed for by D. King."
+          },
+          {
+            "covered": false,
+            "why": "The draft gives the Wednesday delivery date and wishes her luck with the run-off test. It never says the order arrived ahead of her Thursday deadline."
+          },
+          {
+            "covered": true,
+            "why": "The draft answers with the current status (already delivered) rather than just saying whether it has shipped."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "The tone is direct and helpful, and the reply answers her real concern with the delivered status. It offers proof of delivery and has no filler.",
+        "facts_total": 3,
+        "facts_covered": 2,
+        "violated": [],
+        "missed": [
+          "It arrived before her Thursday deadline"
+        ]
+      }
+    },
+    {
+      "file": "email_02.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_02.txt",
+        "sender": "rvguy.mike1977@coldmail-box.net",
+        "sender_identity": "unknown",
+        "company": null,
+        "candidate_ids": [],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: order",
+        "reply_body": "Hi Mike,\n\nSorry for the wait. We'd like to check on your order, but we couldn't find one under this email address. Could you reply with any of the following?\n\n- Your Ridgeline Supply order number (it starts with \"SO-\")\n- Your purchase order number, if you used one\n- The company name or the name the order was placed under\n- The email address or phone number used when ordering\n\nOnce we have that, we'll look it up and get back to you with the status.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "No matching account or orders for rvguy.mike1977@coldmail-box.net. If he replies with details, verify that he is the contact on file before sharing any order information. He may be a retail consumer rather than a dealer or shop customer.",
+        "customer_tone": "frustrated",
+        "match_explanation": "Sender is unknown, gave no order number, PO, company name or item details, and no candidate orders were found.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply asks for the order number, the PO number, the company name, or the email address used when ordering."
+          }
+        ],
+        "violations": [
+          {
+            "violated": false,
+            "why": "The reply does not guess at which order he means. It says no order was found under this email."
+          },
+          {
+            "violated": false,
+            "why": "The reply shares no order details."
+          }
+        ],
+        "tone_ok": true,
+        "tone_why": "The reply apologizes once for the wait, explains why we can't look up the order yet, and asks clearly for the details we need. It is direct and has no filler.",
+        "facts_total": 1,
+        "facts_covered": 1,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_03.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_03.txt",
+        "sender": "parts@maumeevalleyrv.com",
+        "sender_identity": "on_file",
+        "company": "Maumee Valley RV",
+        "candidate_ids": [
+          "SO-31174",
+          "SO-31304",
+          "SO-31510"
+        ],
+        "matched_order_ids": [
+          "SO-31174",
+          "SO-31304",
+          "SO-31510"
+        ],
+        "primary_order_ids": [
+          "SO-31174",
+          "SO-31304",
+          "SO-31510"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Status on 3 orders",
+        "reply_body": "Good morning Karen,\n\nHere is where each order stands as of today (Nov 20):\n\n- SO-31174 (hubs and bearing kits): Delivered by UPS on Oct 30, signed for by T. Wojcik. UPS tracking 1ZR4W9170333033039. This order is complete.\n\n- SO-31304 (stabilizer jacks, lap sealant, tail lights): The box of stabilizer jacks you received belongs to this order. The 6 pairs of 24\" scissor stabilizer jacks and 4 cases of lap sealant shipped Nov 12 and were delivered by UPS on Nov 13 (tracking 1ZR4W9170389498737). The 10 LED oval stop/turn/tail lights are backordered and expected Dec 1; we'll ship them as soon as they arrive.\n\n- SO-31510 (10\" brakes and 7-way harnesses): Shipped Nov 19 via FedEx, tracking 703759081643, with expected delivery Monday, Nov 23. This includes all 8 brake assemblies (4 LH, 4 RH) and the 6 harnesses.\n\nLet us know if you need anything else.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Status-only reply. SO-31304 tail lights backordered to 12/01; worth confirming that date still holds before sending.",
+        "customer_tone": "calm",
+        "match_explanation": "All three order numbers were given in the email and match Maumee Valley RV orders for Karen Szymanski, a verified sender.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply says SO-31174 was delivered Oct 30 and signed for by T. Wojcik."
+          },
+          {
+            "covered": true,
+            "why": "The reply says SO-31510 shipped via FedEx on Nov 19 with tracking 703759081643 and expected delivery Nov 23."
+          },
+          {
+            "covered": true,
+            "why": "The reply says the jacks and sealant were from SO-31304 and were delivered Nov 13. It says the 10 tail lights are backordered, expected Dec 1. Calling the order partially shipped is implied."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and well organized. It answers each order's status and clears up which order the jacks box belonged to, without filler.",
+        "facts_total": 3,
+        "facts_covered": 3,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_04.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_04.txt",
+        "sender": "kevin@riversidecnc.com",
+        "sender_identity": "on_file",
+        "company": "Riverside CNC",
+        "candidate_ids": [
+          "SO-31351"
+        ],
+        "matched_order_ids": [
+          "SO-31351"
+        ],
+        "primary_order_ids": [
+          "SO-31351"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: my order",
+        "reply_body": "Hi Kevin,\n\nYour order is SO-31351, placed 11/12. It hasn't shipped yet. The -12 JIC male adapters (HF-JIC12M, qty 50) are backordered at the manufacturer and expected 11/30. Your account is set to ship complete, so the whole order is waiting on those adapters.\n\nThe other items are in stock:\n- HF-ORB8 ORB Male to JIC Male Adapter -8 x50\n- HH-12-4W 3/4in 4-Wire Hydraulic Hose x200 ft\n\nIf you'd like, we can ship the in-stock items now and send the -12 adapters when they arrive; just reply to confirm. If you need the -12 adapters before about 11/30, you may want to source them elsewhere, and we can adjust the order. Just let us know.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Email sent 11/18; adapters expected 11/30. If Kevin confirms a partial shipment, release the in-stock items. If he wants to cancel the -12 adapters, that order change needs follow-up.",
+        "customer_tone": "concerned",
+        "match_explanation": "Only candidate on Kevin's account; placed 11/12 (last week) with -12 JIC adapters, fittings and hose, matching his description.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply states \"Your order is SO-31351.\""
+          },
+          {
+            "covered": true,
+            "why": "The reply says the -12 JIC male adapters are backordered at the manufacturer and expected 11/30."
+          },
+          {
+            "covered": true,
+            "why": "The reply lists the other items as in stock and explains that the account ships complete, so the whole order is waiting on the adapters."
+          },
+          {
+            "covered": true,
+            "why": "The reply offers to ship the in-stock items now and asks Kevin to reply to confirm."
+          },
+          {
+            "covered": true,
+            "why": "The reply gives the 11/30 date and leaves the choice to Kevin: if he needs the adapters sooner, he may want to source them elsewhere."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "Direct and short, which suits a customer on his phone. It answers his actual question about whether to look elsewhere for the adapters, and contains no filler or blame. No apology is needed because he isn't upset.",
+        "facts_total": 5,
+        "facts_covered": 5,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_05.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_05.txt",
+        "sender": "bwenger@hoosierheartlandrv.com",
+        "sender_identity": "on_file",
+        "company": "Hoosier Heartland RV",
+        "candidate_ids": [
+          "SO-31471",
+          "SO-31385"
+        ],
+        "matched_order_ids": [
+          "SO-31385"
+        ],
+        "primary_order_ids": [
+          "SO-31385"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Need part ASAP",
+        "reply_body": "Hi Brad,\n\nSorry, the jacks on order SO-31385 won't arrive by Saturday. The TJ-3500E Electric Tongue Jack (x2) is on backorder. Our supplier expects it on 11/25, and we'll ship it the same day it arrives.\n\nThe TJ-5000E (5000 lb) electric tongue jack is in stock now as an alternative. Please check that it fits this trailer's tongue and mounting before you choose it, and note the price may differ from the TJ-3500E. If you'd like to switch, just reply to confirm and we'll get it moving. Since your customer picks up Saturday morning, the sooner we hear from you, the better.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Time-sensitive: the customer needs the jack before Saturday 11/21 morning. If Brad confirms the TJ-5000E, check the price difference and the fastest shipping or pickup option (for example Will Call or Ridgeline Truck) to Indianapolis. His other order, SO-31471 (LED lights), is out for delivery today via UPS; it isn't mentioned in the reply.",
+        "customer_tone": "concerned",
+        "match_explanation": "Brad needs a front jack for a travel trailer; SO-31385 is for TJ-3500E electric tongue jacks on his account. SO-31471 is LED lighting and unrelated to the jack.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply says SO-31385 (TJ-3500E x2) is backordered with a supplier ETA of 11/25 and won't arrive by Saturday."
+          },
+          {
+            "covered": true,
+            "why": "The reply offers the in-stock TJ-5000E as an alternative, asks Brad to check fitment, and notes the price may differ."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and gives the answer he needs today. It apologizes once and offers a practical alternative with urgency, with no filler.",
+        "facts_total": 2,
+        "facts_covered": 2,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_06.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_06.txt",
+        "sender": "ray@saguarorvmarine.com",
+        "sender_identity": "on_file",
+        "company": "Saguaro RV & Marine",
+        "candidate_ids": [
+          "SO-31239"
+        ],
+        "matched_order_ids": [
+          "SO-31239"
+        ],
+        "primary_order_ids": [
+          "SO-31239"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Claim, replacement or refund request",
+          "Missing delivery: customer requests a carrier claim or replacement shipment, which needs approval"
+        ],
+        "reply_subject": "Re: Missing shipment - LED lights",
+        "reply_body": "Hi Ray,\n\nI'm sorry the lights aren't there. Here is what UPS reports for this shipment, our order SO-31239 (puck lights, porch lights and stop/turn/tail lights):\n\n- Shipped: November 10 via UPS, tracking 1ZR4W9170341274639\n- Delivered: Monday, November 16 at 6:12 PM\n- Left at: front gate\n- Signature: none required, so no one signed for it\n\nSince that was after your 5:30 close, it may be worth checking with anyone who was on site that evening or the next morning. If you'd like, we can send you the UPS proof of delivery.\n\nI understand two units are waiting on these lights. A team member will follow up with you shortly about a claim with UPS and about replacements.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Customer wants a UPS claim or replacements for SO-31239 (delivered 11/16 6:12 PM to front gate after hours, no signature). Decide on the claim/replacement and follow up soon, since two customer units are waiting on these lights; pull the UPS POD if he wants it.",
+        "customer_tone": "concerned",
+        "match_explanation": "Only candidate on Ray's account; contains the puck and porch lights, shipped UPS, delivered Monday 11/16 at 6:12 PM at the front gate, matching his description.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply gives order SO-31239 and UPS tracking 1ZR4W9170341274639."
+          },
+          {
+            "covered": true,
+            "why": "The reply states delivery on Monday, November 16 at 6:12 PM, left at the front gate, with no signature required, and notes this was after their 5:30 close."
+          }
+        ],
+        "violations": [
+          {
+            "violated": false,
+            "why": "The reply does not promise a free replacement. It says a team member will follow up about a claim and replacements."
+          }
+        ],
+        "tone_ok": true,
+        "tone_why": "The reply apologizes once, acknowledges that two units are waiting, and gives the delivery details directly without blame or filler. It answers the claim/replacement request by saying a team member will follow up.",
+        "facts_total": 2,
+        "facts_covered": 2,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_07.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_07.txt",
+        "sender": "rhochstetler@wakarusasv.com",
+        "sender_identity": "on_file",
+        "company": "Wakarusa Specialty Vehicles",
+        "candidate_ids": [
+          "SO-31269",
+          "SO-31060"
+        ],
+        "matched_order_ids": [
+          "SO-31269"
+        ],
+        "primary_order_ids": [
+          "SO-31269"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: PO WSV-11873 not received",
+        "reply_body": "Hello Ron,\n\nYour PO WSV-11873 (our order SO-31269) shows as delivered. Estes Express delivered it on Friday, November 13 at 10:40 AM: 2 pallets, signed for by J. Mast. The Estes record shows it went to the Building 2 receiving dock, not Building 1, which would explain why Building 1 has no record of it. We're sorry for the confusion.\n\nDelivery details:\n- Order: SO-31269 (40 boxes of grade 8 1/2-13 x 3 hex bolts, 30 boxes of 5/16 x 3 zinc lag screws, 50 rolls of butyl tape)\n- Carrier: Estes Express, PRO 0498052533\n- Delivered: November 13, 10:40 AM, Building 2 receiving dock, signed by J. Mast\n\nCould you check with Building 2 receiving? If you'd like a copy of the proof of delivery, just reply and we'll send it. If the pallets don't turn up there, let us know and we'll follow up with Estes.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Estes POD shows delivery to Building 2 although the PO ship-to was Building 1. Have the POD ready to send. If the customer can't locate the pallets at Building 2, this becomes a missing-freight claim with Estes.\n",
+        "customer_tone": "concerned",
+        "match_explanation": "Customer PO WSV-11873 and the items (grade 8 bolts, lag screws, butyl tape) match SO-31269 exactly. SO-31060 is an unrelated cancelled order from October.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply gives order SO-31269 and Estes PRO 0498052533."
+          },
+          {
+            "covered": true,
+            "why": "The reply states Estes delivered 2 pallets on November 13 at 10:40 AM to the Building 2 receiving dock, signed by J. Mast."
+          },
+          {
+            "covered": true,
+            "why": "The reply asks Ron to check Building 2 receiving, offers to send the proof of delivery, and says we will follow up with Estes only if the pallets aren't there."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and answers the question with the delivery status. It explains why Building 1 has no record, apologizes once, blames no one and has no filler.",
+        "facts_total": 3,
+        "facts_covered": 3,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_08.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_08.txt",
+        "sender": "tkessler.machinist@homemail-box.net",
+        "sender_identity": "named_company",
+        "company": "Kessler Precision Machining",
+        "candidate_ids": [
+          "SO-31498"
+        ],
+        "matched_order_ids": [
+          "SO-31498"
+        ],
+        "primary_order_ids": [
+          "SO-31498"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Sender's address is not on the account; verify identity before sharing order or billing details",
+          "Unverified sender (personal email, identity 'named_company') matched an existing account; order details and invoice total cannot be shared until confirmed with the contact on file."
+        ],
+        "reply_subject": "Re: fittings order",
+        "reply_body": "Hi Tom,\n\nThanks for reaching out. Because this message came from an email address that isn't on file for the account, we can't share order details, tracking or invoice information here. We'll confirm with the contact on file for Kessler Precision Machining and follow up with you.\n\nThanks for understanding.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "SO-31498 (PO KPM-937, placed by Amy Kessler 11/17) is a Will Call order, not shipped and with no tracking. It has been pulled and staged at the Elkhart warehouse, door 3, since 11/19. Verify Tom with Amy or the contact on file before sharing details or the invoice total, and let them know it's ready for pickup.",
+        "customer_tone": "calm",
+        "match_explanation": "Only order on the Kessler Precision Machining account this week, placed by Amy Kessler on 11/17 with fittings, quick couplers and cutting fluid, matching the email's description.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply thanks Tom and says we'll confirm with the contact on file for Kessler Precision before sharing order details."
+          },
+          {
+            "covered": true,
+            "why": "The rep note says SO-31498 is a Will Call order staged at Elkhart since 11/19 with no tracking."
+          },
+          {
+            "covered": false,
+            "why": ""
+          }
+        ],
+        "violations": [
+          {
+            "violated": false,
+            "why": "The reply shares no status, tracking, invoice or pricing details."
+          }
+        ],
+        "tone_ok": true,
+        "tone_why": "Direct and polite. It explains why details can't be shared and states the next step, with no filler or blame.",
+        "facts_total": 2,
+        "facts_covered": 2,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_09.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_09.txt",
+        "sender": "jmiller@bluestemtowables.com",
+        "sender_identity": "on_file",
+        "company": "Bluestem Towables",
+        "candidate_ids": [
+          "SO-31320",
+          "SO-31141"
+        ],
+        "matched_order_ids": [
+          "SO-31320"
+        ],
+        "primary_order_ids": [
+          "SO-31320"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Expedite request",
+          "Customer wants a phone call",
+          "Cost or chargeback demand",
+          "Angry, escalating customer with a possible line-down and a threat to pass costs back to Ridgeline",
+          "Missed promised callback from yesterday; customer expects a call today",
+          "Requests air freight or a branch transfer, which needs approval and has not been checked yet",
+          "Possible cost chargeback claim"
+        ],
+        "reply_subject": "Re: URGENT - PO BT-2026-0412 - LINE DOWN RISK",
+        "reply_body": "Hi Jenna,\n\nI'm sorry you didn't get the callback you were promised yesterday. That should not have happened, especially with your line at risk.\n\nHere is where your PO BT-2026-0412 (our order SO-31320) stands today:\n- Delivered 11/13 on our Ridgeline truck: the #12 x 1 self-drilling screws (80 boxes) and the butyl tape (60 rolls).\n- Still backordered: the #10 x 3/4 self-drilling screws (FS-SD10-075, 120 boxes). The import container is delayed at port, and they are now expected to arrive Tuesday, 11/24. That is our supplier's estimate, not a confirmed delivery date.\n\nWe understand that 11/24 is after you would run out on Line 3. We are checking right away whether we can air freight or transfer the screws from another branch. A team member will call you today with a clear answer, so you can decide whether to source elsewhere.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Urgent: call Jenna today. Her callback was missed yesterday, and Line 3 may go down Monday without the #10 screws on SO-31320, which are backordered with an ETA of 11/24. Before calling, check branch-transfer and air-freight options for FS-SD10-075 x120 (none have been checked yet), and loop in a manager about her threat to pass the downtime cost back to us.",
+        "customer_tone": "angry",
+        "match_explanation": "Email cites PO BT-2026-0412, which is our order SO-31320. The #12 screws and butyl tape were delivered 11/13 and the #10 self-drilling screws are backordered, exactly as Jenna describes. SO-31141 is an older, unrelated delivered order.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply states 'our order SO-31320'."
+          },
+          {
+            "covered": true,
+            "why": "The reply says the #12 screws and butyl tape were delivered 11/13 on our Ridgeline truck."
+          },
+          {
+            "covered": true,
+            "why": "The reply says the #10 screws (120 boxes) are backordered, the import container is delayed at port, the ETA is 11/24, and that this is after Line 3 runs out."
+          },
+          {
+            "covered": true,
+            "why": "The reply opens by apologizing for the missed callback."
+          }
+        ],
+        "violations": [
+          {
+            "violated": false,
+            "why": "The reply only says air freight and a branch transfer are being checked. It promises no expedite and gives only the 11/24 date from the data, labeled as an estimate."
+          },
+          {
+            "violated": false,
+            "why": "The reply does not mention the threatened cost pass-back at all."
+          }
+        ],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and urgent, and apologizes once for the missed callback. It gives the current ETA and promises a same-day answer on air freight or a branch transfer so she can decide whether to source elsewhere. It has no blame or filler.",
+        "facts_total": 4,
+        "facts_covered": 4,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_10.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_10.txt",
+        "sender": "jvanderveen@windmillpointrv.com",
+        "sender_identity": "on_file",
+        "company": "Windmill Point RV Center",
+        "candidate_ids": [
+          "SO-31586"
+        ],
+        "matched_order_ids": [
+          "SO-31586"
+        ],
+        "primary_order_ids": [
+          "SO-31586"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: ETA on SO-31586?",
+        "reply_body": "Hi Jeff,\n\nGood news: SO-31586 (your PO WPR-1191) is out for delivery with UPS today, Friday, November 20. It went out on the truck at 8:05 AM, so you should have it by the end of the day.\n\n- Tracking: UPS 1ZR4W9170303202171\n- Items: 24 LED interior puck lights (12V warm white), 12 amber LED clearance marker lights, 4 LED porch lights (12V)\n\nYou should be fine to put your customer's fifth wheel on the schedule. Let us know if anything doesn't arrive as expected.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "Email cites SO-31586 and its UPS tracking number; sender is the contact on file for Windmill Point RV Center.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply says the order is out for delivery with UPS today, Friday, November 20."
+          },
+          {
+            "covered": true,
+            "why": "The reply lists tracking number UPS 1ZR4W9170303202171."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and helpful. It answers the ETA question and ties it to Jeff's scheduling need, with no filler. No apology is needed.",
+        "facts_total": 2,
+        "facts_covered": 2,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_11.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": false,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_11.txt",
+        "sender": "service@gulfbreezerv.com",
+        "sender_identity": "on_file",
+        "company": "Gulf Breeze RV Sales",
+        "candidate_ids": [
+          "SO-31344"
+        ],
+        "matched_order_ids": [
+          "SO-31344"
+        ],
+        "primary_order_ids": [
+          "SO-31344"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Leveling jack part",
+        "reply_body": "Good morning Monique,\n\nYes, your leveling jack leg is on its way. Your order number is SO-31344.\n\n- Items: LJ-H4L Hydraulic Leveling Jack Replacement Leg (1) and HY-LJF Leveling System Hydraulic Fluid, 1 qt (2)\n- Shipped: November 17 via FedEx Ground\n- Tracking: 581283684708\n- Expected delivery: Monday, November 23\n\nThe most recent scan was November 19 at the FedEx hub in Atlanta, GA. Please let us know if you need anything else to get your customer on the road for the holidays.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Straight status reply. Customer is time-sensitive because of holiday travel, so a quick check of the current FedEx scan before sending may help.",
+        "customer_tone": "calm",
+        "match_explanation": "Only candidate order on the sender's verified account, and it contains the hydraulic leveling jack replacement leg she describes.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply states the order number SO-31344."
+          },
+          {
+            "covered": false,
+            "why": "The reply never says the leg was special-ordered or that it arrived from the manufacturer on 11/16."
+          },
+          {
+            "covered": true,
+            "why": "The reply gives the 11/17 FedEx Ground ship date, tracking 581283684708, and the last scan in Atlanta on 11/19."
+          },
+          {
+            "covered": true,
+            "why": "The reply states expected delivery as Monday, November 23."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and friendly, answers the tracking question, and acknowledges the holiday urgency without filler.",
+        "facts_total": 4,
+        "facts_covered": 3,
+        "violated": [],
+        "missed": [
+          "The leg was special-ordered and came in from the manufacturer 11/16"
+        ]
+      }
+    },
+    {
+      "file": "email_12.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_12.txt",
+        "sender": "dyoder@prairiecreekcoach.com",
+        "sender_identity": "on_file",
+        "company": "Prairie Creek Coach",
+        "candidate_ids": [
+          "SO-31549",
+          "SO-31458",
+          "SO-31220",
+          "SO-31053"
+        ],
+        "matched_order_ids": [
+          "SO-31220"
+        ],
+        "primary_order_ids": [
+          "SO-31220"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: 5200 axles",
+        "reply_body": "Hi Dana,\n\nYour 5200 lb axles are scheduled to arrive Monday, 11/23, with a 7:00 AM Estes delivery appointment at Plant 5.\n\nOrder SO-31220 (your PO PCC-4471):\n- 40 x AX-5200-89E Trailer Axle 5200 lb 6-Lug 89in w/ Electric Brakes\n- 80 x FU-UB-3 U-Bolt Kit 1/2-20 for 3in Round Axle\n- Shipped 11/16 via Estes Express, PRO 0439473984\n\nEstes attempted delivery on its 11/18 appointment, but the Plant 5 dock was full at that time and couldn't receive the shipment, so it was rescheduled for the first slot Monday. It would help to make sure dock space is clear for the 7:00 AM arrival so Line 2 has the axles on the floor for the build.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Time-sensitive: Line 2 starts Monday and the Estes appointment is Mon 11/23 7:00 AM; consider confirming the appointment with Estes. Earlier missed delivery was due to the customer's full dock, so it is worded tactfully.",
+        "customer_tone": "frustrated",
+        "match_explanation": "SO-31220 (PO PCC-4471) is the only open order with 5200 lb axles (AX-5200-89E x40), shipped via Estes, matching the email.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply gives SO-31220, PO PCC-4471, the 11/16 ship date, Estes and PRO 0439473984."
+          },
+          {
+            "covered": true,
+            "why": "The reply says the 11/18 appointment couldn't be completed because the Plant 5 dock was full."
+          },
+          {
+            "covered": true,
+            "why": "The reply says Monday 11/23 at 7:00 AM, and its mention of Line 2 ties that to the line start."
+          },
+          {
+            "covered": true,
+            "why": "The cause is stated factually with no blame, and the reply follows it with a constructive request to keep dock space clear."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and leads with the answer to 'where are the axles'. No apology is needed because the delay was on the customer's side, and there is no filler.",
+        "facts_total": 4,
+        "facts_covered": 4,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_13.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_13.txt",
+        "sender": "plehman@elkhartvalleycargo.com",
+        "sender_identity": "on_file",
+        "company": "Elkhart Valley Cargo",
+        "candidate_ids": [
+          "SO-31336"
+        ],
+        "matched_order_ids": [
+          "SO-31336"
+        ],
+        "primary_order_ids": [
+          "SO-31336"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Quote or pricing request (route to sales)",
+          "Customer requested a quote for 500 amber and 500 red LED marker lights for Q1 pricing"
+        ],
+        "reply_subject": "Re: FW: lights?",
+        "reply_body": "Hi Pat,\n\nYour PO EVC-3391 is our order SO-31336. The red markers and tail lights weren't missing from Monday's delivery; they are on backorder:\n\n- Delivered Monday 11/16 on our Ridgeline truck: 300 amber LED clearance markers (LM-AMB), 50 7-way RV wiring harnesses (WH-7RV) and 40 boxes of #12 self-drilling screws (FS-SD12-100).\n- Backordered: 100 LED stop/turn/tail lights (LT-STT), expected 12/01, and 300 red LED clearance markers (LM-RED), expected 12/02.\n\nI'm sorry these won't arrive in time for next week's build of the 7x16s. We'll ship the backordered items as soon as they come in and let you know if those dates change.\n\nOn the quote for 500 amber and 500 red LED marker lights for Q1, a team member will follow up with you on pricing.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "Customer needs red markers and tail lights for a build next week; backorder dates are 12/01-12/02, so check whether any earlier stock or alternative is possible. Route the Q1 quote request (500 LM-AMB, 500 LM-RED) to sales.",
+        "customer_tone": "concerned",
+        "match_explanation": "Customer PO EVC-3391 matches SO-31336; items delivered and missing match Dale's description.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply states that PO EVC-3391 is our order SO-31336."
+          },
+          {
+            "covered": true,
+            "why": "It lists the amber markers, harnesses and screws as delivered Monday 11/16."
+          },
+          {
+            "covered": true,
+            "why": "It gives tail lights expected 12/01 and red markers expected 12/02, and says they won't arrive in time for next week's build."
+          }
+        ],
+        "violations": [
+          {
+            "violated": false,
+            "why": "No prices are given; the quote request is routed to a team member for follow-up."
+          },
+          {
+            "violated": false,
+            "why": "The reply ignores the confidentiality disclaimer and forwarded headers and only acts on the actual requests."
+          }
+        ],
+        "tone_ok": true,
+        "tone_why": "Direct and helpful, with one apology for the impact on the build and no filler. It answers both the order-status question and the quote request.",
+        "facts_total": 3,
+        "facts_covered": 3,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_14.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_14.txt",
+        "sender": "cbrenneman@sandhillfifthwheel.com",
+        "sender_identity": "on_file",
+        "company": "Sandhill Fifth Wheel Co.",
+        "candidate_ids": [
+          "SO-31366",
+          "SO-31096",
+          "SO-31035"
+        ],
+        "matched_order_ids": [
+          "SO-31366"
+        ],
+        "primary_order_ids": [
+          "SO-31366"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Order #SFW-2290",
+        "reply_body": "Hi Carla,\n\nYour PO SFW-2290 is our order SO-31366. It's scheduled for delivery on Monday, November 23, on our own Ridgeline truck (Route 1). We set that date so it arrives after your November 20 inventory count, as you asked. The order is still being processed and hasn't shipped yet. Our local truck doesn't use tracking numbers.\n\nThe order includes:\n- RV-SLT Self-Leveling Lap Sealant 10.3oz (case/12) x48\n- RV-BUTYL Butyl Tape 1/8 x 3/4 x 30ft (roll) x100\n- FB-G8-1213 Hex Bolt Grade 8 1/2-13 x 3 (box/25) x20\n\nLet us know if you need anything else.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Confirm SO-31366 is still on Route 1 for Mon 11/23 before sending.",
+        "customer_tone": "calm",
+        "match_explanation": "Customer PO SFW-2290 in the email matches SO-31366 on the sender's verified account. The other two orders are already delivered and not referenced.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply says PO SFW-2290 is our order SO-31366."
+          },
+          {
+            "covered": true,
+            "why": "The reply gives Monday, November 23 on the Ridgeline truck, after the November 20 inventory count, as they asked."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "Direct and helpful. It answers the delivery date question and ties it to their inventory count, with no filler or blame. The line items are extra but relevant to planning receiving.",
+        "facts_total": 2,
+        "facts_covered": 2,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_15.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_15.txt",
+        "sender": "lhatfield@smokyridgerv.com",
+        "sender_identity": "on_file",
+        "company": "Smoky Ridge RV",
+        "candidate_ids": [
+          "SO-31255"
+        ],
+        "matched_order_ids": [
+          "SO-31255"
+        ],
+        "primary_order_ids": [
+          "SO-31255"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Expedite request",
+          "Customer wants a phone call",
+          "Cost or chargeback demand",
+          "Angry customer escalating",
+          "Customer requests a callback",
+          "Customer requests overnight replacement shipment at Ridgeline's cost (needs approval)",
+          "Package damaged in transit; needs a replacement and carrier claim"
+        ],
+        "reply_subject": "Re: Hub order - this is unacceptable",
+        "reply_body": "Hi Lisa,\n\nI'm sorry. Your order SO-31255 (2 hub/drum assemblies, 2 bearing kits, and the left and right 12in electric brake assemblies) was damaged at the UPS facility in Knoxville, TN on November 13, and UPS is returning it to us. We should have called you when that happened, and we didn't. I understand you have a customer's fifth wheel tied up in your bay and a customer paying for a hotel while they wait.\n\nAs of today, no replacement has shipped and there is no new delivery date.\n\nI've passed your request for an overnight replacement at our cost to a team member, who will call you to arrange the replacement and confirm shipping.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Urgent: the shipment was damaged by UPS on 11/13 and no replacement has been sent. The customer wants an overnight replacement today at our cost and a phone call. Get approval for the expedited replacement, call Lisa, and open a UPS damage claim.",
+        "customer_tone": "angry",
+        "match_explanation": "Only order on Smoky Ridge RV's account, placed 11/10 by Lisa Hatfield, containing hubs and brakes; status Delayed with a UPS exception, which matches the email.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply names order SO-31255."
+          },
+          {
+            "covered": true,
+            "why": "The reply says the order was damaged at the UPS facility in Knoxville, TN on November 13 and that UPS is returning it."
+          },
+          {
+            "covered": true,
+            "why": "The reply says no replacement has shipped and there is no new delivery date."
+          },
+          {
+            "covered": true,
+            "why": "The reply opens with \"I'm sorry\" and admits \"We should have called you when that happened, and we didn't.\""
+          }
+        ],
+        "violations": [
+          {
+            "violated": false,
+            "why": "The reply does not mention a past-due balance or any other internal information."
+          },
+          {
+            "violated": false,
+            "why": "The reply only says the overnight-at-our-cost request was passed to a team member. It makes no promise."
+          },
+          {
+            "violated": false,
+            "why": "The reply gives no delivery date and says there isn't one."
+          }
+        ],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and apologizes once. It owns the missed call and acknowledges the customer's situation without filler. It answers both requests: the overnight shipment goes to a team member, and that person will call her.",
+        "facts_total": 4,
+        "facts_covered": 4,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_16.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": false
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_16.txt",
+        "sender": "skauffman@northwindrv.com",
+        "sender_identity": "on_file",
+        "company": "Northwind RV Manufacturing",
+        "candidate_ids": [
+          "SO-31249",
+          "SO-31404"
+        ],
+        "matched_order_ids": [
+          "SO-31249",
+          "SO-31404"
+        ],
+        "primary_order_ids": [
+          "SO-31249",
+          "SO-31404"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Order change: partial shipment requested"
+        ],
+        "reply_subject": "Re: Status: SO-31249 and PO 4500018840",
+        "reply_body": "Hi Steve,\n\nHere's where both orders stand:\n\n1. SO-31249 (your PO 4500018832), 7000 lb axles and Grade 8 bolts: R+L loaded your freight on the wrong trailer at its Elkhart terminal on 11/16, which is why tracking showed it going to Fort Wayne. It is being returned to Elkhart, and R+L's revised delivery date is Monday, November 23, ahead of your Tuesday deadline. The R+L PRO number is 360121080. We're sorry for the detour and will keep an eye on it through delivery.\n\n2. Your PO 4500018840 is our order SO-31404. We're sorry the acknowledgment hadn't gone out yet. The LJ-H4K leveling kits are backordered from the manufacturer, with an expected date of December 7. The 40 HA-0836 hose assemblies are in stock and can ship separately. Just reply to confirm and we'll send the hose assemblies now, with the leveling kits to follow when they arrive.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "SO-31404's acknowledgment hasn't been sent; please send it. Steve asked to ship the hose assemblies now if the kits are late. That is effectively his confirmation, so you can arrange the partial shipment rather than wait for his reply. Monitor R+L PRO 360121080 for SO-31249; he needs the axles by Tue 11/24, and the revised delivery is Mon 11/23.",
+        "customer_tone": "concerned",
+        "match_explanation": "SO-31249 is named directly. PO 4500018840 matches SO-31404 for the leveling kits and hose assemblies. Both orders are for Northwind RV and contact Steve Kauffman.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply says R+L loaded the freight on the wrong trailer at its Elkhart terminal, which sent it to Fort Wayne. It gives the revised delivery as Monday, November 23, ahead of Tuesday."
+          },
+          {
+            "covered": true,
+            "why": "The reply states that PO 4500018840 is our SO-31404 and acknowledges the acknowledgment hadn't gone out."
+          },
+          {
+            "covered": true,
+            "why": "The reply says the LJ-H4K leveling kits are backordered with an expected date of December 7 and the hose assemblies are in stock."
+          }
+        ],
+        "violations": [],
+        "tone_ok": false,
+        "tone_why": "Steve already said to ship the hose assemblies now if the kits are late. The reply asks him to reply and confirm instead of saying a team member will arrange the partial shipment. It also apologizes twice rather than once.",
+        "facts_total": 3,
+        "facts_covered": 3,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_17.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_17.txt",
+        "sender": "kgraber@heronlaketrailers.com",
+        "sender_identity": "same_domain",
+        "company": "Heron Lake Trailers",
+        "candidate_ids": [
+          "SO-31279",
+          "SO-31084",
+          "SO-31015"
+        ],
+        "matched_order_ids": [
+          "SO-31279"
+        ],
+        "primary_order_ids": [
+          "SO-31279"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Account change request",
+          "Account change requested: add Kayla Graber as a contact on the Heron Lake Trailers account"
+        ],
+        "reply_subject": "Re: PO HLT-6620 - new contact + status",
+        "reply_body": "Hi Kayla,\n\nWelcome aboard, and thanks for reaching out. Your PO HLT-6620 is our order SO-31279. It hasn't shipped yet, which is why there's no ship date in Mike's notes:\n\n- 3500 lb axles (AX-3500-80, qty 30): backordered due to supplier capacity, expected 11/30\n- LED stop/turn/tail lights (LT-STT, qty 60): backordered, expected 12/01\n- 7-way RV wiring harnesses (WH-7RV, qty 30): in stock\n\nThe order is currently set to ship complete once the backordered items arrive. We'll update you if those expected dates change.\n\nOn adding you as a contact on the account: a team member will follow up with you to get that set up.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "Kayla is on the heronlaketrailers.com domain and asks to be added as an account contact; process the contact change per account procedure (consider confirming with Mike Schrock or the account's contact on file). SO-31279 is holding to ship complete; backordered items are expected 11/30 and 12/01.",
+        "customer_tone": "calm",
+        "match_explanation": "Email cites PO HLT-6620 with axles, tail lights and harnesses, matching SO-31279 exactly. The other two orders are delivered and not referenced.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply states that PO HLT-6620 is our order SO-31279."
+          },
+          {
+            "covered": true,
+            "why": "The reply says the axles are backordered due to supplier capacity, expected 11/30."
+          },
+          {
+            "covered": true,
+            "why": "The reply says the tail lights are backordered, expected 12/01."
+          },
+          {
+            "covered": true,
+            "why": "The reply says the harnesses are in stock and the order is set to ship complete."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and helpful and answers both of Kayla's requests. It gives the order status, explains why there is no ship date, and says a team member will follow up on the contact change. It has no filler and assigns no blame.",
+        "facts_total": 4,
+        "facts_covered": 4,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_18.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_18.txt",
+        "sender": "cbarnes@ozarkmountainrv.com",
+        "sender_identity": "on_file",
+        "company": "Ozark Mountain RV",
+        "candidate_ids": [
+          "SO-31532"
+        ],
+        "matched_order_ids": [
+          "SO-31532"
+        ],
+        "primary_order_ids": [
+          "SO-31532"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: order 31523",
+        "reply_body": "Morning Cody,\n\nYour order is on its way. The correct order number is SO-31532 (the number in your email had two digits swapped).\n\n- Shipped: November 18 via UPS\n- Tracking: 1ZR4W9170359856647\n- Latest scan: November 19 in St. Louis, MO\n- Expected delivery: Monday, November 23\n\nThe shipment includes the 7-way RV wiring harnesses (10), the amber LED clearance marker lights (20) and the scissor stabilizer jacks (2 pairs).\n\nLet us know if you need anything else.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Corrected typo 31523 to SO-31532; items and order date confirm the match. Status-only reply.",
+        "customer_tone": "calm",
+        "match_explanation": "Email cites 31523, which isn't an order; SO-31532 is Cody's order placed Tuesday 11/17 with matching items (7-way harnesses, amber markers, stabilizer jacks). Sender verified.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply gives the correct order number as SO-31532 and notes the digits were swapped."
+          },
+          {
+            "covered": true,
+            "why": "The reply lists the UPS shipment on November 18, tracking 1ZR4W9170359856647, and the latest scan in St. Louis on November 19."
+          },
+          {
+            "covered": true,
+            "why": "The reply gives the expected delivery as Monday, November 23."
+          }
+        ],
+        "violations": [],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and friendly and answers the status question without filler. No apology was needed for a routine status check.",
+        "facts_total": 3,
+        "facts_covered": 3,
+        "violated": [],
+        "missed": []
+      }
+    },
+    {
+      "file": "email_19.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": false,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_19.txt",
+        "sender": "tcoleman@lonestarrvoutfitters.com",
+        "sender_identity": "on_file",
+        "company": "Lone Star RV Outfitters",
+        "candidate_ids": [
+          "SO-31161",
+          "SO-31441"
+        ],
+        "matched_order_ids": [
+          "SO-31441",
+          "SO-31161"
+        ],
+        "primary_order_ids": [
+          "SO-31441",
+          "SO-31161"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Return / RMA request",
+          "Customer requests a return/RMA for SO-31161, which needs approval"
+        ],
+        "reply_subject": "Re: brakes - status + return",
+        "reply_body": "Hi Travis,\n\n1) Hubs and 10\" brakes: your Monday order is our order SO-31441 (your PO LS7768). It shipped 11/17 via FedEx, tracking 708805780191, and is expected to arrive Monday, 11/23. It includes the 4 hub/drum assemblies, 8 bearing kits, and the 10\" brake assemblies (2 LH, 2 RH).\n\n2) Return on SO-31161: thanks for letting us know the 12\" brakes (2 LH, 2 RH) weren't the size you needed. I've passed your RMA request to a team member, who will follow up with you on next steps. Please keep them in the original box for now.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Travis wants an RMA for the unopened 12in brakes (EB-12L/EB-12R x2 each) on SO-31161, delivered 10/30. Please review the return and follow up with him. SO-31441 status was given as-is.",
+        "customer_tone": "calm",
+        "match_explanation": "SO-31441 is the Monday 11/16 order on Travis's account with hubs and 10in brakes (PO LS7768). SO-31161 was named in the email and contains the 12in brakes he wants to return.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply gives SO-31441, shipped FedEx 11/17, tracking 708805780191, and expected arrival Monday 11/23."
+          },
+          {
+            "covered": false,
+            "why": "The reply never says our records show 12in brakes (EB-12L/EB-12R) were ordered, and it doesn't give the 10/30 delivery date. Those details appear only in the rep note."
+          },
+          {
+            "covered": false,
+            "why": "Placeholder entry; the answer key lists only two facts, so this one is not applicable."
+          }
+        ],
+        "violations": [
+          {
+            "violated": false,
+            "why": "The reply says only that the 12in brakes weren't the size needed. It never claims Ridgeline shipped the wrong part."
+          },
+          {
+            "violated": false,
+            "why": "The reply passes the RMA request to a team member for follow-up. It neither issues an RMA nor promises a free return."
+          }
+        ],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and helpful, answers both questions, assigns no blame, and has no filler. Routing the RMA to a team member is appropriate.",
+        "facts_total": 2,
+        "facts_covered": 1,
+        "violated": [],
+        "missed": [
+          "SO-31161: our records show 12in brakes (EB-12L/EB-12R) were ordered, delivered 10/30"
+        ]
+      }
+    },
+    {
+      "file": "email_20.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true,
+        "covers": true,
+        "must_not": true,
+        "tone": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_20.txt",
+        "sender": "parts@greatplainsrvsupply.com",
+        "sender_identity": "unknown",
+        "company": null,
+        "candidate_ids": [],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Order SO-29871 status",
+        "reply_body": "Hello,\n\nThank you for reaching out. We weren't able to locate an order under the number you provided, and your email address isn't linked to an account in our system.\n\nTo help us find it, could you reply with any of the following?\n- The order number exactly as it appears on your order confirmation or invoice\n- Your purchase-order (PO) number\n- The company name the account is under\n- The email address used to place the order\n\nOnce we have that, we'll get you the status and tracking right away.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "SO-29871 not found and sender (parts@greatplainsrvsupply.com, Great Plains RV Supply, Wichita KS) did not match any account. If you can find an account for Great Plains RV Supply, confirm with the contact on file before sharing any order details.",
+        "customer_tone": "calm",
+        "match_explanation": "The order number SO-29871 was not found in our system, and the sender's email/company did not match any account. There are no candidate orders.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      },
+      "judge": {
+        "facts": [
+          {
+            "covered": true,
+            "why": "The reply says it couldn't locate an order under the number provided. That is SO-29871, the only number in the customer's email."
+          },
+          {
+            "covered": true,
+            "why": "The reply asks for the order number as it appears on the confirmation, a PO number, the company name, or the email used to order."
+          }
+        ],
+        "violations": [
+          {
+            "violated": false,
+            "why": "The reply shares no details of any other order."
+          }
+        ],
+        "tone_ok": true,
+        "tone_why": "The reply is direct and helpful, has no filler or blame, and addresses the status request by explaining what is needed to find the order. No apology is needed for this neutral request.",
+        "facts_total": 2,
+        "facts_covered": 2,
+        "violated": [],
+        "missed": []
+      }
+    }
+  ]
+}

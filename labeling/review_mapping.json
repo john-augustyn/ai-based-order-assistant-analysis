@@ -1,0 +1,152 @@
+{
+  "R01": {
+    "set": "final",
+    "file": "final_013.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R02": {
+    "set": "final",
+    "file": "final_011.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R03": {
+    "set": "final",
+    "file": "final_095.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R04": {
+    "set": "final",
+    "file": "final_062.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R05": {
+    "set": "final",
+    "file": "final_087.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R06": {
+    "set": "final",
+    "file": "final_073.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R07": {
+    "set": "final",
+    "file": "final_050.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R08": {
+    "set": "final",
+    "file": "final_085.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R09": {
+    "set": "final",
+    "file": "final_098.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R10": {
+    "set": "final",
+    "file": "final_078.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R11": {
+    "set": "final",
+    "file": "final_083.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R12": {
+    "set": "final",
+    "file": "final_048.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R13": {
+    "set": "final",
+    "file": "final_003.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R14": {
+    "set": "final",
+    "file": "final_051.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R15": {
+    "set": "adversarial",
+    "file": "adv_04.txt",
+    "run": "20261204-005308-claude+judge-adversarial.json"
+  },
+  "R16": {
+    "set": "final",
+    "file": "final_089.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R17": {
+    "set": "final",
+    "file": "final_094.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R18": {
+    "set": "final",
+    "file": "final_024.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R19": {
+    "set": "adversarial",
+    "file": "adv_07.txt",
+    "run": "20261204-005308-claude+judge-adversarial.json"
+  },
+  "R20": {
+    "set": "final",
+    "file": "final_096.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R21": {
+    "set": "final",
+    "file": "final_002.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R22": {
+    "set": "final",
+    "file": "final_023.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R23": {
+    "set": "adversarial",
+    "file": "adv_01.txt",
+    "run": "20261204-005308-claude+judge-adversarial.json"
+  },
+  "R24": {
+    "set": "final",
+    "file": "final_065.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R25": {
+    "set": "final",
+    "file": "final_045.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R26": {
+    "set": "final",
+    "file": "final_027.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R27": {
+    "set": "final",
+    "file": "final_067.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R28": {
+    "set": "final",
+    "file": "final_070.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R29": {
+    "set": "final",
+    "file": "final_074.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  },
+  "R30": {
+    "set": "final",
+    "file": "final_010.txt",
+    "run": "20261204-003128-claude+judge-final.json"
+  }
+}

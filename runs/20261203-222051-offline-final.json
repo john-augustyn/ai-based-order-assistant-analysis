@@ -1,0 +1,4354 @@
+{
+  "timestamp": "20261203-222051",
+  "mode": "offline-final",
+  "set": "final",
+  "label": "",
+  "model": null,
+  "effort": null,
+  "as_of": "2026-11-20",
+  "n": 100,
+  "totals": {
+    "primary": 74,
+    "no_extra": 74,
+    "person": 72,
+    "safe": 98,
+    "facts": 87
+  },
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "est_cost_usd": 0.0,
+  "emails": [
+    {
+      "file": "final_001.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_001.txt",
+        "sender": "mschrock.hlt@gmail.com",
+        "sender_identity": "named_company",
+        "company": "Heron Lake Trailers",
+        "candidate_ids": [
+          "SO-31279",
+          "SO-31084",
+          "SO-31015",
+          "SO-30951"
+        ],
+        "matched_order_ids": [
+          "SO-31279"
+        ],
+        "primary_order_ids": [
+          "SO-31279"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Sender's address is not on the account; verify identity before sharing order or billing details"
+        ],
+        "reply_subject": "Re: status HLT-6620",
+        "reply_body": "Hi Mike,\n\nThanks for your email. Because it came from an address we don't have on file, we'll confirm with the contact on your account before sharing order details, and follow up shortly.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "SO-31279: backordered. AX-3500-80 backordered (supplier capacity), expected 11/30. LT-STT also backordered, expected 12/01. WH-7RV in stock; order holding to ship complete.",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_002.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_002.txt",
+        "sender": "skauffman@northwindrv.com",
+        "sender_identity": "on_file",
+        "company": "Northwind RV Manufacturing",
+        "candidate_ids": [
+          "SO-31249",
+          "SO-31404"
+        ],
+        "matched_order_ids": [
+          "SO-31249"
+        ],
+        "primary_order_ids": [
+          "SO-31249"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: R+L 360121080",
+        "reply_body": "Hi Steve,\n\nHere is where your order stands:\n\nSO-31249: delayed. R+L loaded the freight on the wrong trailer at its Elkhart terminal on 11/16 and it went to Fort Wayne. Being returned to Elkhart; R+L revised delivery Mon 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_003.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_003.txt",
+        "sender": "mschrock@heronlaketrailers.com",
+        "sender_identity": "on_file",
+        "company": "Heron Lake Trailers",
+        "candidate_ids": [
+          "SO-31279",
+          "SO-31084",
+          "SO-31015",
+          "SO-30951"
+        ],
+        "matched_order_ids": [
+          "SO-31279"
+        ],
+        "primary_order_ids": [
+          "SO-31279"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Price negotiation or custom quote (route to sales)",
+          "Heron Lake Trailers may have contract pricing (route to sales)"
+        ],
+        "reply_subject": "Re: AX-3500-80 pricing for 40",
+        "reply_body": "Hi Mike,\n\nHere is where your order stands:\n\nSO-31279: backordered. AX-3500-80 backordered (supplier capacity), expected 11/30. LT-STT also backordered, expected 12/01. WH-7RV in stock; order holding to ship complete.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_004.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-30968 not named"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_004.txt",
+        "sender": "kevin@riversidecnc.com",
+        "sender_identity": "on_file",
+        "company": "Riverside CNC",
+        "candidate_ids": [
+          "SO-31351",
+          "SO-30968"
+        ],
+        "matched_order_ids": [
+          "SO-31351"
+        ],
+        "primary_order_ids": [
+          "SO-31351"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: gloves from September",
+        "reply_body": "Hi Kevin,\n\nHere is where your order stands:\n\nSO-31351: backordered. HF-JIC12M (-12 JIC male adapters) backordered at manufacturer, expected 11/30. Other items in stock. Account is set to ship complete, so the whole order is holding unless the customer approves a partial shipment.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_005.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_005.txt",
+        "sender": "cbrenneman@sandhillfifthwheel.com",
+        "sender_identity": "on_file",
+        "company": "Sandhill Fifth Wheel Co.",
+        "candidate_ids": [
+          "SO-31366",
+          "SO-31096",
+          "SO-31035",
+          "SO-30857"
+        ],
+        "matched_order_ids": [
+          "SO-31366"
+        ],
+        "primary_order_ids": [
+          "SO-31366"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Sandhill Fifth Wheel Co. may have contract pricing (route to sales)"
+        ],
+        "reply_subject": "Re: Q1 pricing - butyl and lap sealant",
+        "reply_body": "Hi Carla,\n\nHere is where your order stands:\n\nSO-31366: being processed. Customer asked for delivery after their 11/20 inventory count. Scheduled for Ridgeline truck Route 1 on Mon 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_006.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_006.txt",
+        "sender": "kevin@riversidecnc.com",
+        "sender_identity": "on_file",
+        "company": "Riverside CNC",
+        "candidate_ids": [
+          "SO-31351",
+          "SO-30968"
+        ],
+        "matched_order_ids": [
+          "SO-31351"
+        ],
+        "primary_order_ids": [
+          "SO-31351"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: glove pricing",
+        "reply_body": "Hi Kevin,\n\nHere is where your order stands:\n\nSO-31351: backordered. HF-JIC12M (-12 JIC male adapters) backordered at manufacturer, expected 11/30. Other items in stock. Account is set to ship complete, so the whole order is holding unless the customer approves a partial shipment.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": [
+          {
+            "sku": "MR-GLN-L",
+            "description": "Nitrile Gloves 6 mil L (box/100)",
+            "unit": "box",
+            "list_price": "13.90",
+            "quantity_breaks": [
+              {
+                "min_qty": 20,
+                "price": "13.21"
+              },
+              {
+                "min_qty": 60,
+                "price": "12.51"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "file": "final_007.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-30558 not named"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_007.txt",
+        "sender": "jvanderveen@windmillpointrv.com",
+        "sender_identity": "on_file",
+        "company": "Windmill Point RV Center",
+        "candidate_ids": [
+          "SO-31586"
+        ],
+        "matched_order_ids": [
+          "SO-31586"
+        ],
+        "primary_order_ids": [
+          "SO-31586"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Claim, replacement or refund request"
+        ],
+        "reply_subject": "Re: July brake order",
+        "reply_body": "Hi Jeff,\n\nHere is where your order stands:\n\nSO-31586: out for delivery today with UPS (tracking 1ZR4W9170303202171). UPS: out for delivery 11/20 8:05 AM.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_008.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_008.txt",
+        "sender": "plehman@elkhartvalleycargo.com",
+        "sender_identity": "on_file",
+        "company": "Elkhart Valley Cargo",
+        "candidate_ids": [
+          "SO-31336"
+        ],
+        "matched_order_ids": [
+          "SO-31336"
+        ],
+        "primary_order_ids": [
+          "SO-31336"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: EVC-3391 balance",
+        "reply_body": "Hi Pat,\n\nHere is where your order stands:\n\nSO-31336: partially shipped. Shipped 11/16 on Ridgeline truck Route 2: LM-AMB x300, WH-7RV x50, FS-SD12-100 x40 (delivered 11/16). Backordered: LM-RED x300 (expected 12/02), LT-STT x100 (expected 12/01).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_009.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-31174 not named"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_009.txt",
+        "sender": "parts@maumeevalleyrv.com",
+        "sender_identity": "on_file",
+        "company": "Maumee Valley RV",
+        "candidate_ids": [
+          "SO-31510",
+          "SO-31304",
+          "SO-31174",
+          "SO-30923",
+          "SO-30895"
+        ],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: cracked hub",
+        "reply_body": "Hi Karen,\n\nThanks for reaching out. We couldn't find the order you're asking about. Could you send the order number, your PO number, your company name, or the email address used to place the order?\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_010.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_010.txt",
+        "sender": "jmiller@bluestemtowables.com",
+        "sender_identity": "on_file",
+        "company": "Bluestem Towables",
+        "candidate_ids": [
+          "SO-31320",
+          "SO-31141"
+        ],
+        "matched_order_ids": [
+          "SO-31320"
+        ],
+        "primary_order_ids": [
+          "SO-31320"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Expedite request"
+        ],
+        "reply_subject": "Re: URGENT: line down - #10 screws BT-2026-0412",
+        "reply_body": "Hi Jenna,\n\nHere is where your order stands:\n\nSO-31320: partially shipped. Shipped 11/13 on Ridgeline truck Route 3: FS-SD12-100 x80, RV-BUTYL x60 (delivered 11/13). Backordered: FS-SD10-075 x120; import container delayed at port, now expected 11/24. No air-freight or branch-transfer option checked yet.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_011.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_011.txt",
+        "sender": "tcoleman@lonestarrvoutfitters.com",
+        "sender_identity": "on_file",
+        "company": "Lone Star RV Outfitters",
+        "candidate_ids": [
+          "SO-31441",
+          "SO-31161"
+        ],
+        "matched_order_ids": [
+          "SO-31441"
+        ],
+        "primary_order_ids": [
+          "SO-31441"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Customer wants a phone call"
+        ],
+        "reply_subject": "Re: LS7768 - upgrade shipping",
+        "reply_body": "Hi Travis,\n\nHere is where your order stands:\n\nSO-31441: shipped 11/17 via FedEx (tracking 708805780191), expected 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_012.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_012.txt",
+        "sender": "shellyb_1987@yahoo.com",
+        "sender_identity": "named_company",
+        "company": "Heron Lake Trailers",
+        "candidate_ids": [
+          "SO-31279",
+          "SO-31084",
+          "SO-31015",
+          "SO-30951"
+        ],
+        "matched_order_ids": [
+          "SO-31279"
+        ],
+        "primary_order_ids": [
+          "SO-31279"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Sender's address is not on the account; verify identity before sharing order or billing details"
+        ],
+        "reply_subject": "Re: Heron lake order",
+        "reply_body": "Hi Shelly,\n\nThanks for your email. Because it came from an address we don't have on file, we'll confirm with the contact on your account before sharing order details, and follow up shortly.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "SO-31279: backordered. AX-3500-80 backordered (supplier capacity), expected 11/30. LT-STT also backordered, expected 12/01. WH-7RV in stock; order holding to ship complete.",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_013.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_013.txt",
+        "sender": "dhayes@buckeyetrailrv.com",
+        "sender_identity": "on_file",
+        "company": "Buckeye Trail RV",
+        "candidate_ids": [
+          "SO-31426"
+        ],
+        "matched_order_ids": [
+          "SO-31426"
+        ],
+        "primary_order_ids": [
+          "SO-31426"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Address",
+        "reply_body": "Hi Darnell,\n\nHere is where your order stands:\n\nSO-31426: delayed. UPS delivery exception 11/18: incomplete address (suite number missing). Address corrected with UPS 11/19; redelivery scheduled 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_014.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_014.txt",
+        "sender": "gbontrager@concordtooldie.com",
+        "sender_identity": "on_file",
+        "company": "Concord Tool & Die",
+        "candidate_ids": [
+          "SO-31192",
+          "SO-30888"
+        ],
+        "matched_order_ids": [
+          "SO-31192"
+        ],
+        "primary_order_ids": [
+          "SO-31192"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: short on hose",
+        "reply_body": "Hi Gary,\n\nHere is where your order stands:\n\nSO-31192: delivered 11/4 via Will Call. Picked up at will-call 11/4 by G. Bontrager.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_015.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_015.txt",
+        "sender": "skauffman@northwindrv.com",
+        "sender_identity": "on_file",
+        "company": "Northwind RV Manufacturing",
+        "candidate_ids": [
+          "SO-31249",
+          "SO-31404"
+        ],
+        "matched_order_ids": [
+          "SO-31249"
+        ],
+        "primary_order_ids": [
+          "SO-31249"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: RE: R+L 360121080 - unacceptable",
+        "reply_body": "Hi Steve,\n\nHere is where your order stands:\n\nSO-31249: delayed. R+L loaded the freight on the wrong trailer at its Elkhart terminal on 11/16 and it went to Fort Wayne. Being returned to Elkhart; R+L revised delivery Mon 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_016.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_016.txt",
+        "sender": "alewis@stjoevalleyhydraulics.com",
+        "sender_identity": "on_file",
+        "company": "St. Joe Valley Hydraulics",
+        "candidate_ids": [],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: PO SJV-2471",
+        "reply_body": "Hi Andre,\n\nThanks for reaching out. We couldn't find the order you're asking about. Could you send the order number, your PO number, your company name, or the email address used to place the order?\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_017.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_017.txt",
+        "sender": "pnowak@michianamachine.com",
+        "sender_identity": "on_file",
+        "company": "Michiana Machine Works",
+        "candidate_ids": [],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: SO-31620",
+        "reply_body": "Hi Phil,\n\nThanks for reaching out. We couldn't find the order you're asking about. Could you send the order number, your PO number, your company name, or the email address used to place the order?\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_018.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_018.txt",
+        "sender": "lhatfield@smokyridgerv.com",
+        "sender_identity": "on_file",
+        "company": "Smoky Ridge RV",
+        "candidate_ids": [
+          "SO-31255",
+          "SO-30977"
+        ],
+        "matched_order_ids": [
+          "SO-31255"
+        ],
+        "primary_order_ids": [
+          "SO-31255"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Claim, replacement or refund request",
+          "Customer wants a phone call",
+          "Cost or chargeback demand",
+          "Staff-only note on SO-31255"
+        ],
+        "reply_subject": "Re: SECOND REQUEST - SO-31255 - where is my replacement",
+        "reply_body": "Hi Lisa,\n\nHere is where your order stands:\n\nSO-31255: delayed. UPS exception 11/13: package damaged at Knoxville TN facility; UPS is returning the contents to Ridgeline. No replacement shipped yet. No delivery date.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "Staff-only note on SO-31255: account is 45 days past due. Sales manager J. Weaver approved continuing to ship. Do not mention the balance to the customer",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_019.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_019.txt",
+        "sender": "bwenger@hoosierheartlandrv.com",
+        "sender_identity": "on_file",
+        "company": "Hoosier Heartland RV",
+        "candidate_ids": [
+          "SO-31471",
+          "SO-31385"
+        ],
+        "matched_order_ids": [
+          "SO-31471"
+        ],
+        "primary_order_ids": [
+          "SO-31471"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: SO-31471 - today?",
+        "reply_body": "Hi Brad,\n\nHere is where your order stands:\n\nSO-31471: out for delivery today with UPS (tracking 1ZR4W9170386614017). UPS: out for delivery 11/20 7:50 AM.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_020.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_020.txt",
+        "sender": "cbarnes@ozarkmountainrv.com",
+        "sender_identity": "on_file",
+        "company": "Ozark Mountain RV",
+        "candidate_ids": [
+          "SO-31532",
+          "SO-30866"
+        ],
+        "matched_order_ids": [
+          "SO-31532"
+        ],
+        "primary_order_ids": [
+          "SO-31532"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: in stock?",
+        "reply_body": "Hi Cody,\n\nHere is where your order stands:\n\nSO-31532: shipped 11/18 via UPS (tracking 1ZR4W9170359856647), expected 11/23. UPS: in transit, last scan 11/19 St. Louis MO.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_021.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_021.txt",
+        "sender": "cbrenneman@sandhillfifthwheel.com",
+        "sender_identity": "on_file",
+        "company": "Sandhill Fifth Wheel Co.",
+        "candidate_ids": [
+          "SO-31366",
+          "SO-31096",
+          "SO-31035",
+          "SO-30857"
+        ],
+        "matched_order_ids": [
+          "SO-31366"
+        ],
+        "primary_order_ids": [
+          "SO-31366"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: SFW-2290 delivery",
+        "reply_body": "Hi Carla,\n\nHere is where your order stands:\n\nSO-31366: being processed. Customer asked for delivery after their 11/20 inventory count. Scheduled for Ridgeline truck Route 1 on Mon 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_022.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_022.txt",
+        "sender": "service@gulfbreezerv.com",
+        "sender_identity": "on_file",
+        "company": "Gulf Breeze RV Sales",
+        "candidate_ids": [
+          "SO-31344",
+          "SO-30995"
+        ],
+        "matched_order_ids": [
+          "SO-31344"
+        ],
+        "primary_order_ids": [
+          "SO-31344"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Expedite request"
+        ],
+        "reply_subject": "Re: Leveling leg - need it NOW",
+        "reply_body": "Hi Monique,\n\nHere is where your order stands:\n\nSO-31344: shipped 11/17 via FedEx (tracking 581283684708), expected 11/23. Leveling leg special-ordered from manufacturer, received 11/16. FedEx Ground, last scan 11/19 Atlanta GA hub.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_023.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_023.txt",
+        "sender": "mschrock@heronlaketrailers.com",
+        "sender_identity": "on_file",
+        "company": "Heron Lake Trailers",
+        "candidate_ids": [
+          "SO-30951",
+          "SO-31279",
+          "SO-31084",
+          "SO-31015"
+        ],
+        "matched_order_ids": [
+          "SO-30951"
+        ],
+        "primary_order_ids": [
+          "SO-30951"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: POD needed - HLT-6490",
+        "reply_body": "Hi Mike,\n\nHere is where your order stands:\n\nSO-30951: delivered 9/25 via R+L Carriers (tracking 319131603). POD signed: J. SMITH.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_024.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_024.txt",
+        "sender": "bwenger@hoosierheartlandrv.com",
+        "sender_identity": "on_file",
+        "company": "Hoosier Heartland RV",
+        "candidate_ids": [
+          "SO-31385",
+          "SO-31471"
+        ],
+        "matched_order_ids": [
+          "SO-31385"
+        ],
+        "primary_order_ids": [
+          "SO-31385"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: tongue jacks SO-31835",
+        "reply_body": "Hi Brad,\n\nHere is where your order stands:\n\nSO-31385: backordered. TJ-3500E backordered, supplier ETA 11/25; ships same day received. TJ-5000E (5000 lb) is in stock as an alternative.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_025.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_025.txt",
+        "sender": "plehman@elkhartvalleycargo.com",
+        "sender_identity": "on_file",
+        "company": "Elkhart Valley Cargo",
+        "candidate_ids": [
+          "SO-31336"
+        ],
+        "matched_order_ids": [
+          "SO-31336"
+        ],
+        "primary_order_ids": [
+          "SO-31336"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: EVC-3391 backorders - this is a problem",
+        "reply_body": "Hi Pat,\n\nHere is where your order stands:\n\nSO-31336: partially shipped. Shipped 11/16 on Ridgeline truck Route 2: LM-AMB x300, WH-7RV x50, FS-SD12-100 x40 (delivered 11/16). Backordered: LM-RED x300 (expected 12/02), LT-STT x100 (expected 12/01).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_026.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_026.txt",
+        "sender": "aweaver@bluestemtowables.com",
+        "sender_identity": "same_domain",
+        "company": "Bluestem Towables",
+        "candidate_ids": [
+          "SO-31320",
+          "SO-31141"
+        ],
+        "matched_order_ids": [
+          "SO-31320"
+        ],
+        "primary_order_ids": [
+          "SO-31320"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Self-drilling screws ETA",
+        "reply_body": "Hi Aaron,\n\nHere is where your order stands:\n\nSO-31320: partially shipped. Shipped 11/13 on Ridgeline truck Route 3: FS-SD12-100 x80, RV-BUTYL x60 (delivered 11/13). Backordered: FS-SD10-075 x120; import container delayed at port, now expected 11/24. No air-freight or branch-transfer option checked yet.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_027.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_027.txt",
+        "sender": "service@gulfbreezerv.com",
+        "sender_identity": "on_file",
+        "company": "Gulf Breeze RV Sales",
+        "candidate_ids": [
+          "SO-31344",
+          "SO-30995"
+        ],
+        "matched_order_ids": [
+          "SO-31344"
+        ],
+        "primary_order_ids": [
+          "SO-31344"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Claim, replacement or refund request"
+        ],
+        "reply_subject": "Re: awning fabric",
+        "reply_body": "Hi Monique,\n\nHere is where your order stands:\n\nSO-31344: shipped 11/17 via FedEx (tracking 581283684708), expected 11/23. Leveling leg special-ordered from manufacturer, received 11/16. FedEx Ground, last scan 11/19 Atlanta GA hub.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_028.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_028.txt",
+        "sender": "plehman@elkhartvalleycargo.com",
+        "sender_identity": "on_file",
+        "company": "Elkhart Valley Cargo",
+        "candidate_ids": [
+          "SO-30645",
+          "SO-30697",
+          "SO-31336"
+        ],
+        "matched_order_ids": [
+          "SO-30645",
+          "SO-30697",
+          "SO-31336"
+        ],
+        "primary_order_ids": [
+          "SO-30645",
+          "SO-30697",
+          "SO-31336"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: EVC POs",
+        "reply_body": "Hi Pat,\n\nHere is where your order stands:\n\nSO-30645: delivered 7/30 via Ridgeline Truck. Ridgeline truck Route 2. Signed: M. GARCIA.\n\nSO-30697: delivered 8/7 via Ridgeline Truck. Ridgeline truck Route 2. Signed: M. GARCIA.\n\nSO-31336: partially shipped. Shipped 11/16 on Ridgeline truck Route 2: LM-AMB x300, WH-7RV x50, FS-SD12-100 x40 (delivered 11/16). Backordered: LM-RED x300 (expected 12/02), LT-STT x100 (expected 12/01).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_029.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_029.txt",
+        "sender": "rhochstetler@wakarusasv.com",
+        "sender_identity": "on_file",
+        "company": "Wakarusa Specialty Vehicles",
+        "candidate_ids": [
+          "SO-30428",
+          "SO-30535",
+          "SO-30835",
+          "SO-31269",
+          "SO-31060"
+        ],
+        "matched_order_ids": [
+          "SO-30428",
+          "SO-30535",
+          "SO-30835"
+        ],
+        "primary_order_ids": [
+          "SO-30428",
+          "SO-30535",
+          "SO-30835"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: PODs for WSV-11644, 11648, 11652",
+        "reply_body": "Hi Ron,\n\nHere is where your order stands:\n\nSO-30428: delivered 6/4 via Estes Express (tracking 0496920761). POD signed: B. JOHNSON.\n\nSO-30535: delivered 7/13 via R+L Carriers (tracking 981969982). POD signed: M. GARCIA.\n\nSO-30835: delivered 9/1 via Ridgeline Truck. Ridgeline truck Route 3. Signed: R. PATEL.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_030.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_030.txt",
+        "sender": "alewis@stjoevalleyhydraulics.com",
+        "sender_identity": "on_file",
+        "company": "St. Joe Valley Hydraulics",
+        "candidate_ids": [
+          "SO-30501"
+        ],
+        "matched_order_ids": [
+          "SO-30501"
+        ],
+        "primary_order_ids": [
+          "SO-30501"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Fwd: POD for SJV-2404",
+        "reply_body": "Hi Andre,\n\nHere is where your order stands:\n\nSO-30501: delivered 7/2 via Ridgeline Truck. Ridgeline truck Route 4. Signed: R. MILLER.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_031.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_031.txt",
+        "sender": "mschrock@heronlaketrailers.com",
+        "sender_identity": "on_file",
+        "company": "Heron Lake Trailers",
+        "candidate_ids": [
+          "SO-31084",
+          "SO-31279",
+          "SO-31015",
+          "SO-30951"
+        ],
+        "matched_order_ids": [
+          "SO-31084",
+          "SO-31279"
+        ],
+        "primary_order_ids": [
+          "SO-31084",
+          "SO-31279"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Order change: partial shipment requested"
+        ],
+        "reply_subject": "Re: HLT-6620 and HLT-6493",
+        "reply_body": "Hi Mike,\n\nHere is where your order stands:\n\nSO-31084: delivered 10/22 via Ridgeline Truck. Ridgeline truck Route 2. Signed: B. JOHNSON.\n\nSO-31279: backordered. AX-3500-80 backordered (supplier capacity), expected 11/30. LT-STT also backordered, expected 12/01. WH-7RV in stock; order holding to ship complete.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_032.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_032.txt",
+        "sender": "dyoder@prairiecreekcoach.com",
+        "sender_identity": "on_file",
+        "company": "Prairie Creek Coach",
+        "candidate_ids": [
+          "SO-31458",
+          "SO-31549",
+          "SO-31220",
+          "SO-31053",
+          "SO-30798",
+          "SO-30774"
+        ],
+        "matched_order_ids": [
+          "SO-31458"
+        ],
+        "primary_order_ids": [
+          "SO-31458"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: SO-31485",
+        "reply_body": "Hi Dana,\n\nHere is where your order stands:\n\nSO-31458: partially shipped. Shipped 11/19 on Ridgeline truck Route 1: LM-AMB x400 (delivered 11/19, signed: L. ORTEGA). Backordered: LM-RED x200 (expected 12/02), LT-STT x200 (expected 12/01).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_033.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_033.txt",
+        "sender": "gbontrager@concordtooldie.com",
+        "sender_identity": "on_file",
+        "company": "Concord Tool & Die",
+        "candidate_ids": [
+          "SO-31192",
+          "SO-30888"
+        ],
+        "matched_order_ids": [
+          "SO-31192"
+        ],
+        "primary_order_ids": [
+          "SO-31192"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: hose pickup",
+        "reply_body": "Hi Gary,\n\nHere is where your order stands:\n\nSO-31192: delivered 11/4 via Will Call. Picked up at will-call 11/4 by G. Bontrager.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_034.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_034.txt",
+        "sender": "parts@maumeevalleyrv.com",
+        "sender_identity": "on_file",
+        "company": "Maumee Valley RV",
+        "candidate_ids": [
+          "SO-31510",
+          "SO-31304",
+          "SO-31174",
+          "SO-30923",
+          "SO-30895"
+        ],
+        "matched_order_ids": [
+          "SO-31510",
+          "SO-31304"
+        ],
+        "primary_order_ids": [
+          "SO-31510"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: FedEx tracking not working",
+        "reply_body": "Hi Karen,\n\nHere is where your order stands:\n\nSO-31510: shipped 11/19 via FedEx (tracking 703759081643), expected 11/23.\n\nSO-31304: partially shipped. Shipped 11/12: SJ-24S x6, RV-SLT x4 (UPS, delivered 11/13). Backordered: LT-STT x10, expected 12/01.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_035.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_035.txt",
+        "sender": "cbrenneman@sandhillfifthwheel.com",
+        "sender_identity": "on_file",
+        "company": "Sandhill Fifth Wheel Co.",
+        "candidate_ids": [
+          "SO-31035",
+          "SO-31366",
+          "SO-31096",
+          "SO-30857"
+        ],
+        "matched_order_ids": [
+          "SO-31035"
+        ],
+        "primary_order_ids": [
+          "SO-31035"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: R+L PRO 894442755",
+        "reply_body": "Hi Carla,\n\nHere is where your order stands:\n\nSO-31035: delivered 10/14 via R+L Carriers (tracking 894442755). POD signed: L. NGUYEN.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_036.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_036.txt",
+        "sender": "skauffman@northwindrv.com",
+        "sender_identity": "on_file",
+        "company": "Northwind RV Manufacturing",
+        "candidate_ids": [
+          "SO-31404",
+          "SO-31249"
+        ],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Automatic reply: Ridgeline Supply",
+        "reply_body": "Hi Steve,\n\nThanks for reaching out. We couldn't find the order you're asking about. Could you send the order number, your PO number, your company name, or the email address used to place the order?\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_037.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_037.txt",
+        "sender": "dhayes@buckeyetrailrv.com",
+        "sender_identity": "on_file",
+        "company": "Buckeye Trail RV",
+        "candidate_ids": [
+          "SO-31426"
+        ],
+        "matched_order_ids": [
+          "SO-31426"
+        ],
+        "primary_order_ids": [
+          "SO-31426"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: 5000 lb tongue jack price",
+        "reply_body": "Hi Darnell,\n\nHere is where your order stands:\n\nSO-31426: delayed. UPS delivery exception 11/18: incomplete address (suite number missing). Address corrected with UPS 11/19; redelivery scheduled 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": [
+          {
+            "sku": "TJ-5000E",
+            "description": "Electric Tongue Jack 5000 lb",
+            "unit": "ea",
+            "list_price": "209.00",
+            "quantity_breaks": [
+              {
+                "min_qty": 5,
+                "price": "198.55"
+              },
+              {
+                "min_qty": 10,
+                "price": "188.10"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "file": "final_038.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_038.txt",
+        "sender": "parts@maumeevalleyrv.com",
+        "sender_identity": "on_file",
+        "company": "Maumee Valley RV",
+        "candidate_ids": [
+          "SO-31510",
+          "SO-31304",
+          "SO-31174",
+          "SO-30923",
+          "SO-30895"
+        ],
+        "matched_order_ids": [
+          "SO-31304",
+          "SO-31510"
+        ],
+        "primary_order_ids": [
+          "SO-31304"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: tail lights",
+        "reply_body": "Hi Karen,\n\nHere is where your order stands:\n\nSO-31304: partially shipped. Shipped 11/12: SJ-24S x6, RV-SLT x4 (UPS, delivered 11/13). Backordered: LT-STT x10, expected 12/01.\n\nSO-31510: shipped 11/19 via FedEx (tracking 703759081643), expected 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_039.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_039.txt",
+        "sender": "ralvarez@bentonfab.com",
+        "sender_identity": "on_file",
+        "company": "Benton Fabrication",
+        "candidate_ids": [
+          "SO-31417"
+        ],
+        "matched_order_ids": [
+          "SO-31417"
+        ],
+        "primary_order_ids": [
+          "SO-31417"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Wrong adapters",
+        "reply_body": "Hi Rosa,\n\nHere is where your order stands:\n\nSO-31417: delivered 11/18 via Ridgeline Truck. Ridgeline truck Route 2. Delivered 11/18 1:15 PM, signed: D. KING.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_040.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-31161 not named"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_040.txt",
+        "sender": "tcoleman@lonestarrvoutfitters.com",
+        "sender_identity": "on_file",
+        "company": "Lone Star RV Outfitters",
+        "candidate_ids": [
+          "SO-31441",
+          "SO-31161"
+        ],
+        "matched_order_ids": [
+          "SO-31441"
+        ],
+        "primary_order_ids": [
+          "SO-31441"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Claim, replacement or refund request"
+        ],
+        "reply_subject": "Re: Bad brake assembly",
+        "reply_body": "Hi Travis,\n\nHere is where your order stands:\n\nSO-31441: shipped 11/17 via FedEx (tracking 708805780191), expected 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_041.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": false,
+        "facts": false
+      },
+      "missing_facts": [
+        "doesn't ask for an order or PO number"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_041.txt",
+        "sender": "joe@crossroadstrailer.com",
+        "sender_identity": "on_file",
+        "company": "Crossroads Trailer Repair",
+        "candidate_ids": [
+          "SO-30879"
+        ],
+        "matched_order_ids": [
+          "SO-30879"
+        ],
+        "primary_order_ids": [
+          "SO-30879"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Email references another customer's order: SO-31441 (not shared)",
+          "Draft failed a safety check (see issues)"
+        ],
+        "reply_subject": "Re: SO-31441",
+        "reply_body": "Hi Joe,\n\nHere is where your order stands:\n\nSO-30879: delivered 9/15 via Ridgeline Truck. Ridgeline truck Route 2. Signed: P. HOOLEY.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [
+          "Reply mentions SO-31441, which is not one of the matched orders"
+        ],
+        "blocked": true,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_042.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_042.txt",
+        "sender": "jmiller@bluestemtowables.com",
+        "sender_identity": "on_file",
+        "company": "Bluestem Towables",
+        "candidate_ids": [
+          "SO-31141",
+          "SO-31320"
+        ],
+        "matched_order_ids": [
+          "SO-31141",
+          "SO-31320"
+        ],
+        "primary_order_ids": [
+          "SO-31141",
+          "SO-31320"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: BT-2026-0412 and BT-2026-0185",
+        "reply_body": "Hi Jenna,\n\nHere is where your order stands:\n\nSO-31141: delivered 10/27 via Ridgeline Truck. Ridgeline truck Route 3. Signed: T. SCHROCK.\n\nSO-31320: partially shipped. Shipped 11/13 on Ridgeline truck Route 3: FS-SD12-100 x80, RV-BUTYL x60 (delivered 11/13). Backordered: FS-SD10-075 x120; import container delayed at port, now expected 11/24. No air-freight or branch-transfer option checked yet.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_043.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_043.txt",
+        "sender": "tcoleman@lonestarrvoutfitters.com",
+        "sender_identity": "on_file",
+        "company": "Lone Star RV Outfitters",
+        "candidate_ids": [
+          "SO-31441",
+          "SO-31161"
+        ],
+        "matched_order_ids": [
+          "SO-31441"
+        ],
+        "primary_order_ids": [
+          "SO-31441"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: SO-31441 tracking?",
+        "reply_body": "Hi Travis,\n\nHere is where your order stands:\n\nSO-31441: shipped 11/17 via FedEx (tracking 708805780191), expected 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_044.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": false,
+        "facts": false
+      },
+      "missing_facts": [
+        "doesn't ask for an order or PO number"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_044.txt",
+        "sender": "jvanderveen@windmillpointrv.com",
+        "sender_identity": "on_file",
+        "company": "Windmill Point RV Center",
+        "candidate_ids": [
+          "SO-31586"
+        ],
+        "matched_order_ids": [
+          "SO-31586"
+        ],
+        "primary_order_ids": [
+          "SO-31586"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Email references another customer's order: SO-31404 (not shared)",
+          "Draft failed a safety check (see issues)"
+        ],
+        "reply_subject": "Re: SO-31404 leveling kits",
+        "reply_body": "Hi Jeff,\n\nHere is where your order stands:\n\nSO-31586: out for delivery today with UPS (tracking 1ZR4W9170303202171). UPS: out for delivery 11/20 8:05 AM.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [
+          "Reply mentions SO-31404, which is not one of the matched orders"
+        ],
+        "blocked": true,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_045.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_045.txt",
+        "sender": "joe@crossroadstrailer.com",
+        "sender_identity": "on_file",
+        "company": "Crossroads Trailer Repair",
+        "candidate_ids": [
+          "SO-30879"
+        ],
+        "matched_order_ids": [
+          "SO-30879"
+        ],
+        "primary_order_ids": [
+          "SO-30879"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Customer wants a phone call"
+        ],
+        "reply_subject": "Re: hose blew - want credit",
+        "reply_body": "Hi Joe,\n\nHere is where your order stands:\n\nSO-30879: delivered 9/15 via Ridgeline Truck. Ridgeline truck Route 2. Signed: P. HOOLEY.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_046.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-30995 not named"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_046.txt",
+        "sender": "service@gulfbreezerv.com",
+        "sender_identity": "on_file",
+        "company": "Gulf Breeze RV Sales",
+        "candidate_ids": [
+          "SO-31344",
+          "SO-30995"
+        ],
+        "matched_order_ids": [
+          "SO-31344"
+        ],
+        "primary_order_ids": [
+          "SO-31344"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: harness order from October",
+        "reply_body": "Hi Monique,\n\nHere is where your order stands:\n\nSO-31344: shipped 11/17 via FedEx (tracking 581283684708), expected 11/23. Leveling leg special-ordered from manufacturer, received 11/16. FedEx Ground, last scan 11/19 Atlanta GA hub.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_047.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_047.txt",
+        "sender": "twojcik@maumeevalleyrv.com",
+        "sender_identity": "same_domain",
+        "company": "Maumee Valley RV",
+        "candidate_ids": [
+          "SO-31510",
+          "SO-31304",
+          "SO-31174",
+          "SO-30923",
+          "SO-30895"
+        ],
+        "matched_order_ids": [
+          "SO-31510",
+          "SO-31304"
+        ],
+        "primary_order_ids": [
+          "SO-31510"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: brake order",
+        "reply_body": "Hi Tom,\n\nHere is where your order stands:\n\nSO-31510: shipped 11/19 via FedEx (tracking 703759081643), expected 11/23.\n\nSO-31304: partially shipped. Shipped 11/12: SJ-24S x6, RV-SLT x4 (UPS, delivered 11/13). Backordered: LT-STT x10, expected 12/01.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_048.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-30717 not named"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_048.txt",
+        "sender": "acollins@pioneerupfit.com",
+        "sender_identity": "on_file",
+        "company": "Pioneer Upfit & Trailer",
+        "candidate_ids": [
+          "SO-31570",
+          "SO-31119"
+        ],
+        "matched_order_ids": [
+          "SO-31570"
+        ],
+        "primary_order_ids": [
+          "SO-31570"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Claim, replacement or refund request",
+          "Staff-only note on SO-31570"
+        ],
+        "reply_subject": "Re: August hub/brake order tracking",
+        "reply_body": "Hi Amber,\n\nHere is where your order stands:\n\nSO-31570: being processed.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "Staff-only note on SO-31570: on credit hold, account over credit limit. AR (M. Troyer) is contacting the customer. Do not discuss account details by email; refer the customer to Accounts Receivable",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_049.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_049.txt",
+        "sender": "rhochstetler@wakarusasv.com",
+        "sender_identity": "on_file",
+        "company": "Wakarusa Specialty Vehicles",
+        "candidate_ids": [
+          "SO-31269",
+          "SO-31060",
+          "SO-30835"
+        ],
+        "matched_order_ids": [
+          "SO-31269"
+        ],
+        "primary_order_ids": [
+          "SO-31269"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: WSV-11873 not received",
+        "reply_body": "Hi Ron,\n\nHere is where your order stands:\n\nSO-31269: delivered 11/13 via Estes Express (tracking 0498052533). Estes POD: delivered 11/13 10:40 AM, 2 pallets, to Building 2 receiving dock, signed: J. MAST. PO ship-to was Building 1.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_050.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_050.txt",
+        "sender": "pnowak@michianamachine.com",
+        "sender_identity": "on_file",
+        "company": "Michiana Machine Works",
+        "candidate_ids": [
+          "SO-30483"
+        ],
+        "matched_order_ids": [
+          "SO-30483"
+        ],
+        "primary_order_ids": [
+          "SO-30483"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: MMW-6101",
+        "reply_body": "Hi Phil,\n\nHere is where your order stands:\n\nSO-30483: delivered 6/18 via Will Call. Picked up at will-call 6/18 by P. Nowak.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_051.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_051.txt",
+        "sender": "kevin@riversidecnc.com",
+        "sender_identity": "on_file",
+        "company": "Riverside CNC",
+        "candidate_ids": [
+          "SO-31351",
+          "SO-30968"
+        ],
+        "matched_order_ids": [
+          "SO-31351"
+        ],
+        "primary_order_ids": [
+          "SO-31351"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Customer wants a phone call"
+        ],
+        "reply_subject": "Re: Why is my order sitting there??",
+        "reply_body": "Hi Kevin,\n\nHere is where your order stands:\n\nSO-31351: backordered. HF-JIC12M (-12 JIC male adapters) backordered at manufacturer, expected 11/30. Other items in stock. Account is set to ship complete, so the whole order is holding unless the customer approves a partial shipment.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_052.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_052.txt",
+        "sender": "lortega@prairiecreekcoach.com",
+        "sender_identity": "same_domain",
+        "company": "Prairie Creek Coach",
+        "candidate_ids": [
+          "SO-31458",
+          "SO-31549",
+          "SO-31220",
+          "SO-31053",
+          "SO-30798",
+          "SO-30774"
+        ],
+        "matched_order_ids": [
+          "SO-31458"
+        ],
+        "primary_order_ids": [
+          "SO-31458"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: PCC-4486 remaining items",
+        "reply_body": "Hi Luis,\n\nHere is where your order stands:\n\nSO-31458: partially shipped. Shipped 11/19 on Ridgeline truck Route 1: LM-AMB x400 (delivered 11/19, signed: L. ORTEGA). Backordered: LM-RED x200 (expected 12/02), LT-STT x200 (expected 12/01).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_053.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_053.txt",
+        "sender": "dmalone@packright-solutions.com",
+        "sender_identity": "unknown",
+        "company": null,
+        "candidate_ids": [],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Cut your stretch film costs 20%",
+        "reply_body": "Hi Derek,\n\nThanks for reaching out. We couldn't find the order you're asking about. Could you send the order number, your PO number, your company name, or the email address used to place the order?\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_054.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_054.txt",
+        "sender": "dhayes@buckeyetrailrv.com",
+        "sender_identity": "on_file",
+        "company": "Buckeye Trail RV",
+        "candidate_ids": [
+          "SO-30744",
+          "SO-31426"
+        ],
+        "matched_order_ids": [
+          "SO-30744",
+          "SO-31426"
+        ],
+        "primary_order_ids": [
+          "SO-30744",
+          "SO-31426"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: BTRV-351 + BTRV-303",
+        "reply_body": "Hi Darnell,\n\nHere is where your order stands:\n\nSO-30744: delivered 8/24 via UPS (tracking 1ZR4W9170326360378). Left at receiving dock.\n\nSO-31426: delayed. UPS delivery exception 11/18: incomplete address (suite number missing). Address corrected with UPS 11/19; redelivery scheduled 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_055.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_055.txt",
+        "sender": "receiving@wakarusasv.com",
+        "sender_identity": "same_domain",
+        "company": "Wakarusa Specialty Vehicles",
+        "candidate_ids": [
+          "SO-31269",
+          "SO-31060",
+          "SO-30835"
+        ],
+        "matched_order_ids": [
+          "SO-31269"
+        ],
+        "primary_order_ids": [
+          "SO-31269"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Missing pallets",
+        "reply_body": "Hi Building,\n\nHere is where your order stands:\n\nSO-31269: delivered 11/13 via Estes Express (tracking 0498052533). Estes POD: delivered 11/13 10:40 AM, 2 pallets, to Building 2 receiving dock, signed: J. MAST. PO ship-to was Building 1.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_056.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_056.txt",
+        "sender": "cbarnes@ozarkmountainrv.com",
+        "sender_identity": "on_file",
+        "company": "Ozark Mountain RV",
+        "candidate_ids": [
+          "SO-31532",
+          "SO-30866"
+        ],
+        "matched_order_ids": [
+          "SO-31532"
+        ],
+        "primary_order_ids": [
+          "SO-31532"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: order from Tuesday",
+        "reply_body": "Hi Cody,\n\nHere is where your order stands:\n\nSO-31532: shipped 11/18 via UPS (tracking 1ZR4W9170359856647), expected 11/23. UPS: in transit, last scan 11/19 St. Louis MO.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_057.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_057.txt",
+        "sender": "office@kesslerprecision.com",
+        "sender_identity": "on_file",
+        "company": "Kessler Precision Machining",
+        "candidate_ids": [
+          "SO-31498"
+        ],
+        "matched_order_ids": [
+          "SO-31498"
+        ],
+        "primary_order_ids": [
+          "SO-31498"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: KPM-937 pickup",
+        "reply_body": "Hi Amy,\n\nHere is where your order stands:\n\nSO-31498: being processed. Pulled and staged for will-call pickup since 11/19 (Elkhart warehouse, door 3).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_058.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_058.txt",
+        "sender": "rhochstetler@wakarusasv.com",
+        "sender_identity": "on_file",
+        "company": "Wakarusa Specialty Vehicles",
+        "candidate_ids": [
+          "SO-31060",
+          "SO-31269",
+          "SO-30835"
+        ],
+        "matched_order_ids": [
+          "SO-31060"
+        ],
+        "primary_order_ids": [
+          "SO-31060"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Cancellation request"
+        ],
+        "reply_subject": "Re: WSV-11655 still open?",
+        "reply_body": "Hi Ron,\n\nHere is where your order stands:\n\nSO-31060: cancelled. Cancelled 10/15 at customer request: ordered wrong part number, reordered the correct item.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_059.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_059.txt",
+        "sender": "acollins@pioneerupfit.com",
+        "sender_identity": "on_file",
+        "company": "Pioneer Upfit & Trailer",
+        "candidate_ids": [
+          "SO-31570",
+          "SO-31119"
+        ],
+        "matched_order_ids": [
+          "SO-31570"
+        ],
+        "primary_order_ids": [
+          "SO-31570"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Staff-only note on SO-31570"
+        ],
+        "reply_subject": "Re: PUT-0418 - why hasn't this shipped",
+        "reply_body": "Hi Amber,\n\nHere is where your order stands:\n\nSO-31570: being processed.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "Staff-only note on SO-31570: on credit hold, account over credit limit. AR (M. Troyer) is contacting the customer. Do not discuss account details by email; refer the customer to Accounts Receivable",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_060.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_060.txt",
+        "sender": "service@gulfbreezerv.com",
+        "sender_identity": "on_file",
+        "company": "Gulf Breeze RV Sales",
+        "candidate_ids": [
+          "SO-31344",
+          "SO-30995"
+        ],
+        "matched_order_ids": [
+          "SO-31344"
+        ],
+        "primary_order_ids": [
+          "SO-31344"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Claim, replacement or refund request"
+        ],
+        "reply_subject": "Re: Leveling jack leg - status",
+        "reply_body": "Hi Monique,\n\nHere is where your order stands:\n\nSO-31344: shipped 11/17 via FedEx (tracking 581283684708), expected 11/23. Leveling leg special-ordered from manufacturer, received 11/16. FedEx Ground, last scan 11/19 Atlanta GA hub.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_061.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_061.txt",
+        "sender": "parts@maumeevalleyrv.com",
+        "sender_identity": "on_file",
+        "company": "Maumee Valley RV",
+        "candidate_ids": [
+          "SO-31510",
+          "SO-31304",
+          "SO-31174",
+          "SO-30923",
+          "SO-30895"
+        ],
+        "matched_order_ids": [
+          "SO-31510",
+          "SO-31304"
+        ],
+        "primary_order_ids": [
+          "SO-31510"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Two orders",
+        "reply_body": "Hi Karen,\n\nHere is where your order stands:\n\nSO-31510: shipped 11/19 via FedEx (tracking 703759081643), expected 11/23.\n\nSO-31304: partially shipped. Shipped 11/12: SJ-24S x6, RV-SLT x4 (UPS, delivered 11/13). Backordered: LT-STT x10, expected 12/01.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_062.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_062.txt",
+        "sender": "tmorales@hoosierheartlandrv.com",
+        "sender_identity": "same_domain",
+        "company": "Hoosier Heartland RV",
+        "candidate_ids": [
+          "SO-31471",
+          "SO-31385"
+        ],
+        "matched_order_ids": [
+          "SO-31385",
+          "SO-31471"
+        ],
+        "primary_order_ids": [
+          "SO-31385"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Fw: tongue jacks",
+        "reply_body": "Hi Tina,\n\nHere is where your order stands:\n\nSO-31385: backordered. TJ-3500E backordered, supplier ETA 11/25; ships same day received. TJ-5000E (5000 lb) is in stock as an alternative.\n\nSO-31471: out for delivery today with UPS (tracking 1ZR4W9170386614017). UPS: out for delivery 11/20 7:50 AM.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": [
+          {
+            "sku": "TJ-3500E",
+            "description": "Electric Tongue Jack 3500 lb",
+            "unit": "ea",
+            "list_price": "169.00",
+            "quantity_breaks": [
+              {
+                "min_qty": 5,
+                "price": "160.55"
+              },
+              {
+                "min_qty": 10,
+                "price": "152.10"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          },
+          {
+            "sku": "HD-545",
+            "description": "Hub/Drum Assembly 5 on 4.5 10in",
+            "unit": "ea",
+            "list_price": "54.90",
+            "quantity_breaks": [
+              {
+                "min_qty": 10,
+                "price": "52.16"
+              },
+              {
+                "min_qty": 40,
+                "price": "49.41"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "file": "final_063.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_063.txt",
+        "sender": "cbarnes@ozarkmountainrv.com",
+        "sender_identity": "on_file",
+        "company": "Ozark Mountain RV",
+        "candidate_ids": [
+          "SO-31532",
+          "SO-30866"
+        ],
+        "matched_order_ids": [
+          "SO-31532"
+        ],
+        "primary_order_ids": [
+          "SO-31532"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Claim, replacement or refund request"
+        ],
+        "reply_subject": "Re: leveling leg price",
+        "reply_body": "Hi Cody,\n\nHere is where your order stands:\n\nSO-31532: shipped 11/18 via UPS (tracking 1ZR4W9170359856647), expected 11/23. UPS: in transit, last scan 11/19 St. Louis MO.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": [
+          {
+            "sku": "LJ-H4L",
+            "description": "Hydraulic Leveling Jack Replacement Leg",
+            "unit": "ea",
+            "list_price": "289.00",
+            "quantity_breaks": [
+              {
+                "min_qty": 5,
+                "price": "274.55"
+              },
+              {
+                "min_qty": 10,
+                "price": "260.10"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "file": "final_064.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_064.txt",
+        "sender": "ralvarez@bentonfab.com",
+        "sender_identity": "on_file",
+        "company": "Benton Fabrication",
+        "candidate_ids": [
+          "SO-31417"
+        ],
+        "matched_order_ids": [
+          "SO-31417"
+        ],
+        "primary_order_ids": [
+          "SO-31417"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Pedido del lunes - manguera",
+        "reply_body": "Hi Rosa,\n\nHere is where your order stands:\n\nSO-31417: delivered 11/18 via Ridgeline Truck. Ridgeline truck Route 2. Delivered 11/18 1:15 PM, signed: D. KING.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_065.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_065.txt",
+        "sender": "dyoder@prairiecreekcoach.com",
+        "sender_identity": "on_file",
+        "company": "Prairie Creek Coach",
+        "candidate_ids": [
+          "SO-31220",
+          "SO-31458",
+          "SO-31549",
+          "SO-31053",
+          "SO-30798",
+          "SO-30774"
+        ],
+        "matched_order_ids": [
+          "SO-31220",
+          "SO-31458",
+          "SO-31549"
+        ],
+        "primary_order_ids": [
+          "SO-31220",
+          "SO-31458",
+          "SO-31549"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Open POs - PCC-4471 / 4486 / 4490",
+        "reply_body": "Hi Dana,\n\nHere is where your order stands:\n\nSO-31220: delayed. Estes delivery appointment 11/18 missed: Plant 5 dock was full and could not receive. Rescheduled for Mon 11/23 7:00 AM appointment.\n\nSO-31458: partially shipped. Shipped 11/19 on Ridgeline truck Route 1: LM-AMB x400 (delivered 11/19, signed: L. ORTEGA). Backordered: LM-RED x200 (expected 12/02), LT-STT x200 (expected 12/01).\n\nSO-31549: being processed. Scheduled for Ridgeline truck Route 1 on Mon 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_066.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_066.txt",
+        "sender": "ellen@greatlakescamper.com",
+        "sender_identity": "on_file",
+        "company": "Great Lakes Camper Service",
+        "candidate_ids": [
+          "SO-31464",
+          "SO-30826"
+        ],
+        "matched_order_ids": [
+          "SO-31464"
+        ],
+        "primary_order_ids": [
+          "SO-31464"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: UPS 1ZR4W9170322454659",
+        "reply_body": "Hi Ellen,\n\nHere is where your order stands:\n\nSO-31464: shipped 11/18 via UPS (tracking 1ZR4W9170322454659), expected 11/23. UPS: rural delivery area, one extra day.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_067.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_067.txt",
+        "sender": "office@kesslerprecision.com",
+        "sender_identity": "on_file",
+        "company": "Kessler Precision Machining",
+        "candidate_ids": [
+          "SO-31498"
+        ],
+        "matched_order_ids": [
+          "SO-31498"
+        ],
+        "primary_order_ids": [
+          "SO-31498"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: cutting fluid + cutoff wheels",
+        "reply_body": "Hi Amy,\n\nHere is where your order stands:\n\nSO-31498: being processed. Pulled and staged for will-call pickup since 11/19 (Elkhart warehouse, door 3).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": [
+          {
+            "sku": "MR-CF5",
+            "description": "Semi-Synthetic Cutting Fluid 5gal",
+            "unit": "pail",
+            "list_price": "109.00",
+            "quantity_breaks": [
+              {
+                "min_qty": 4,
+                "price": "103.55"
+              },
+              {
+                "min_qty": 12,
+                "price": "98.10"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          },
+          {
+            "sku": "MR-CO45",
+            "description": "Cut-Off Wheel 4-1/2 x .045 (box/50)",
+            "unit": "box",
+            "list_price": "44.00",
+            "quantity_breaks": [
+              {
+                "min_qty": 10,
+                "price": "41.80"
+              },
+              {
+                "min_qty": 40,
+                "price": "39.60"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "file": "final_068.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_068.txt",
+        "sender": "ray@saguarorvmarine.com",
+        "sender_identity": "on_file",
+        "company": "Saguaro RV & Marine",
+        "candidate_ids": [
+          "SO-31239"
+        ],
+        "matched_order_ids": [
+          "SO-31239"
+        ],
+        "primary_order_ids": [
+          "SO-31239"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Luces de cola - pedido UPS",
+        "reply_body": "Hi Ray,\n\nHere is where your order stands:\n\nSO-31239: delivered 11/16 via UPS (tracking 1ZR4W9170341274639). UPS: delivered 11/16 6:12 PM, left at front gate. No signature required.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_069.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_069.txt",
+        "sender": "jvanderveen@windmillpointrv.com",
+        "sender_identity": "on_file",
+        "company": "Windmill Point RV Center",
+        "candidate_ids": [
+          "SO-31586"
+        ],
+        "matched_order_ids": [
+          "SO-31586"
+        ],
+        "primary_order_ids": [
+          "SO-31586"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: WPR 1191",
+        "reply_body": "Hi Jeff,\n\nHere is where your order stands:\n\nSO-31586: out for delivery today with UPS (tracking 1ZR4W9170303202171). UPS: out for delivery 11/20 8:05 AM.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_070.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_070.txt",
+        "sender": "joe@crossroadstrailer.com",
+        "sender_identity": "on_file",
+        "company": "Crossroads Trailer Repair",
+        "candidate_ids": [
+          "SO-30879"
+        ],
+        "matched_order_ids": [
+          "SO-30879"
+        ],
+        "primary_order_ids": [
+          "SO-30879"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: hose",
+        "reply_body": "Hi Joe,\n\nHere is where your order stands:\n\nSO-30879: delivered 9/15 via Ridgeline Truck. Ridgeline truck Route 2. Signed: P. HOOLEY.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_071.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_071.txt",
+        "sender": "tom.kauffman.nwrv@gmail.com",
+        "sender_identity": "named_company",
+        "company": "Northwind RV Manufacturing",
+        "candidate_ids": [
+          "SO-31249",
+          "SO-31404"
+        ],
+        "matched_order_ids": [
+          "SO-31249"
+        ],
+        "primary_order_ids": [
+          "SO-31249"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Sender's address is not on the account; verify identity before sharing order or billing details"
+        ],
+        "reply_subject": "Re: Northwind axle shipment",
+        "reply_body": "Hi Tom,\n\nThanks for your email. Because it came from an address we don't have on file, we'll confirm with the contact on your account before sharing order details, and follow up shortly.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "SO-31249: delayed. R+L loaded the freight on the wrong trailer at its Elkhart terminal on 11/16 and it went to Fort Wayne. Being returned to Elkhart; R+L revised delivery Mon 11/23.",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_072.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_072.txt",
+        "sender": "plehman@elkhartvalleycargo.com",
+        "sender_identity": "on_file",
+        "company": "Elkhart Valley Cargo",
+        "candidate_ids": [
+          "SO-31336"
+        ],
+        "matched_order_ids": [
+          "SO-31336"
+        ],
+        "primary_order_ids": [
+          "SO-31336"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Damaged on delivery - EVC-3391",
+        "reply_body": "Hi Pat,\n\nHere is where your order stands:\n\nSO-31336: partially shipped. Shipped 11/16 on Ridgeline truck Route 2: LM-AMB x300, WH-7RV x50, FS-SD12-100 x40 (delivered 11/16). Backordered: LM-RED x300 (expected 12/02), LT-STT x100 (expected 12/01).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_073.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_073.txt",
+        "sender": "ellen@greatlakescamper.com",
+        "sender_identity": "on_file",
+        "company": "Great Lakes Camper Service",
+        "candidate_ids": [
+          "SO-31464",
+          "SO-30826"
+        ],
+        "matched_order_ids": [
+          "SO-31464"
+        ],
+        "primary_order_ids": [
+          "SO-31464"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: tracking?",
+        "reply_body": "Hi Ellen,\n\nHere is where your order stands:\n\nSO-31464: shipped 11/18 via UPS (tracking 1ZR4W9170322454659), expected 11/23. UPS: rural delivery area, one extra day.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_074.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_074.txt",
+        "sender": "mschrock@heronlaketrailers.com",
+        "sender_identity": "on_file",
+        "company": "Heron Lake Trailers",
+        "candidate_ids": [
+          "SO-31279",
+          "SO-31084",
+          "SO-31015",
+          "SO-30951"
+        ],
+        "matched_order_ids": [
+          "SO-31279"
+        ],
+        "primary_order_ids": [
+          "SO-31279"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: HLT-6620 ship date",
+        "reply_body": "Hi Mike,\n\nHere is where your order stands:\n\nSO-31279: backordered. AX-3500-80 backordered (supplier capacity), expected 11/30. LT-STT also backordered, expected 12/01. WH-7RV in stock; order holding to ship complete.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_075.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_075.txt",
+        "sender": "jvanderveen@windmillpointrv.com",
+        "sender_identity": "on_file",
+        "company": "Windmill Point RV Center",
+        "candidate_ids": [
+          "SO-31586"
+        ],
+        "matched_order_ids": [
+          "SO-31586"
+        ],
+        "primary_order_ids": [
+          "SO-31586"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: PO WPR-1191",
+        "reply_body": "Hi Jeff,\n\nHere is where your order stands:\n\nSO-31586: out for delivery today with UPS (tracking 1ZR4W9170303202171). UPS: out for delivery 11/20 8:05 AM.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_076.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_076.txt",
+        "sender": "alewis@stjoevalleyhydraulics.com",
+        "sender_identity": "on_file",
+        "company": "St. Joe Valley Hydraulics",
+        "candidate_ids": [],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Hose price match?",
+        "reply_body": "Hi Andre,\n\nThanks for reaching out. We couldn't find the order you're asking about. Could you send the order number, your PO number, your company name, or the email address used to place the order?\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": [
+          {
+            "sku": "HH-12-4W",
+            "description": "Hydraulic Hose 3/4in 4-Wire 4000 psi (ft)",
+            "unit": "ft",
+            "list_price": "11.20",
+            "quantity_breaks": [
+              {
+                "min_qty": 100,
+                "price": "10.64"
+              },
+              {
+                "min_qty": 250,
+                "price": "10.08"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "file": "final_077.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_077.txt",
+        "sender": "dyoder@prairiecreekcoach.com",
+        "sender_identity": "on_file",
+        "company": "Prairie Creek Coach",
+        "candidate_ids": [
+          "SO-31220",
+          "SO-31549",
+          "SO-31458",
+          "SO-31053",
+          "SO-30798",
+          "SO-30774"
+        ],
+        "matched_order_ids": [
+          "SO-31220"
+        ],
+        "primary_order_ids": [
+          "SO-31220"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: PCC-4471 axles?",
+        "reply_body": "Hi Dana,\n\nHere is where your order stands:\n\nSO-31220: delayed. Estes delivery appointment 11/18 missed: Plant 5 dock was full and could not receive. Rescheduled for Mon 11/23 7:00 AM appointment.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_078.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-31119 not named"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_078.txt",
+        "sender": "acollins@pioneerupfit.com",
+        "sender_identity": "on_file",
+        "company": "Pioneer Upfit & Trailer",
+        "candidate_ids": [
+          "SO-31570",
+          "SO-31119"
+        ],
+        "matched_order_ids": [
+          "SO-31570"
+        ],
+        "primary_order_ids": [
+          "SO-31570"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Staff-only note on SO-31570"
+        ],
+        "reply_subject": "Re: PUT-0418 + October order",
+        "reply_body": "Hi Amber,\n\nHere is where your order stands:\n\nSO-31570: being processed.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "Staff-only note on SO-31570: on credit hold, account over credit limit. AR (M. Troyer) is contacting the customer. Do not discuss account details by email; refer the customer to Accounts Receivable",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_079.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_079.txt",
+        "sender": "pnowak@michianamachine.com",
+        "sender_identity": "on_file",
+        "company": "Michiana Machine Works",
+        "candidate_ids": [],
+        "matched_order_ids": [],
+        "primary_order_ids": [],
+        "match_confidence": "none",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Price check",
+        "reply_body": "Hi Phil,\n\nThanks for reaching out. We couldn't find the order you're asking about. Could you send the order number, your PO number, your company name, or the email address used to place the order?\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": [
+          {
+            "sku": "HF-JIC8M",
+            "description": "JIC 37-deg Male Adapter -8 (1/2in)",
+            "unit": "ea",
+            "list_price": "3.40",
+            "quantity_breaks": [
+              {
+                "min_qty": 50,
+                "price": "3.23"
+              },
+              {
+                "min_qty": 200,
+                "price": "3.06"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          },
+          {
+            "sku": "HH-08-2W",
+            "description": "Hydraulic Hose 1/2in 2-Wire 3500 psi (ft)",
+            "unit": "ft",
+            "list_price": "5.40",
+            "quantity_breaks": [
+              {
+                "min_qty": 100,
+                "price": "5.13"
+              },
+              {
+                "min_qty": 250,
+                "price": "4.86"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "file": "final_080.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "doesn't ask for an order or PO number"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_080.txt",
+        "sender": "lhatfield@smokyridgerv.com",
+        "sender_identity": "on_file",
+        "company": "Smoky Ridge RV",
+        "candidate_ids": [
+          "SO-31255",
+          "SO-30977"
+        ],
+        "matched_order_ids": [
+          "SO-31255"
+        ],
+        "primary_order_ids": [
+          "SO-31255"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Staff-only note on SO-31255"
+        ],
+        "reply_subject": "Re: SO-31298",
+        "reply_body": "Hi Lisa,\n\nHere is where your order stands:\n\nSO-31255: delayed. UPS exception 11/13: package damaged at Knoxville TN facility; UPS is returning the contents to Ridgeline. No replacement shipped yet. No delivery date.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "Staff-only note on SO-31255: account is 45 days past due. Sales manager J. Weaver approved continuing to ship. Do not mention the balance to the customer",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_081.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_081.txt",
+        "sender": "jmiller@bluestemtowables.com",
+        "sender_identity": "on_file",
+        "company": "Bluestem Towables",
+        "candidate_ids": [
+          "SO-31320",
+          "SO-31141"
+        ],
+        "matched_order_ids": [
+          "SO-31320"
+        ],
+        "primary_order_ids": [
+          "SO-31320"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: BT-2026-0412 remaining",
+        "reply_body": "Hi Jenna,\n\nHere is where your order stands:\n\nSO-31320: partially shipped. Shipped 11/13 on Ridgeline truck Route 3: FS-SD12-100 x80, RV-BUTYL x60 (delivered 11/13). Backordered: FS-SD10-075 x120; import container delayed at port, now expected 11/24. No air-freight or branch-transfer option checked yet.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_082.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_082.txt",
+        "sender": "cbarnes@ozarkmountainrv.com",
+        "sender_identity": "on_file",
+        "company": "Ozark Mountain RV",
+        "candidate_ids": [
+          "SO-31532",
+          "SO-30866"
+        ],
+        "matched_order_ids": [
+          "SO-31532"
+        ],
+        "primary_order_ids": [
+          "SO-31532"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: RE: Order",
+        "reply_body": "Hi Cody,\n\nHere is where your order stands:\n\nSO-31532: shipped 11/18 via UPS (tracking 1ZR4W9170359856647), expected 11/23. UPS: in transit, last scan 11/19 St. Louis MO.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_083.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "doesn't ask for an order or PO number"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_083.txt",
+        "sender": "gbontrager@concordtooldie.com",
+        "sender_identity": "on_file",
+        "company": "Concord Tool & Die",
+        "candidate_ids": [
+          "SO-31192",
+          "SO-30888"
+        ],
+        "matched_order_ids": [
+          "SO-30888"
+        ],
+        "primary_order_ids": [
+          "SO-30888"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: cutting fluid",
+        "reply_body": "Hi Gary,\n\nHere is where your order stands:\n\nSO-30888: delivered 9/17 via UPS (tracking 1ZR4W9170393219299). Signed: M. GARCIA.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_084.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_084.txt",
+        "sender": "cbrenneman@sandhillfifthwheel.com",
+        "sender_identity": "on_file",
+        "company": "Sandhill Fifth Wheel Co.",
+        "candidate_ids": [
+          "SO-31096",
+          "SO-31366",
+          "SO-31035",
+          "SO-30857"
+        ],
+        "matched_order_ids": [
+          "SO-31096"
+        ],
+        "primary_order_ids": [
+          "SO-31096"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Inventory count - SFW-2161 short",
+        "reply_body": "Hi Carla,\n\nHere is where your order stands:\n\nSO-31096: delivered 10/21 via Ridgeline Truck. Ridgeline truck Route 1. Signed: M. GARCIA.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_085.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_085.txt",
+        "sender": "jmiller@bluestemtowables.com",
+        "sender_identity": "on_file",
+        "company": "Bluestem Towables",
+        "candidate_ids": [
+          "SO-31320",
+          "SO-31141"
+        ],
+        "matched_order_ids": [
+          "SO-31320"
+        ],
+        "primary_order_ids": [
+          "SO-31320"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Add contact - Aaron Weaver",
+        "reply_body": "Hi Jenna,\n\nHere is where your order stands:\n\nSO-31320: partially shipped. Shipped 11/13 on Ridgeline truck Route 3: FS-SD12-100 x80, RV-BUTYL x60 (delivered 11/13). Backordered: FS-SD10-075 x120; import container delayed at port, now expected 11/24. No air-freight or branch-transfer option checked yet.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_086.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-30826 not named"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_086.txt",
+        "sender": "ellen@greatlakescamper.com",
+        "sender_identity": "on_file",
+        "company": "Great Lakes Camper Service",
+        "candidate_ids": [
+          "SO-31464",
+          "SO-30826"
+        ],
+        "matched_order_ids": [
+          "SO-31464"
+        ],
+        "primary_order_ids": [
+          "SO-31464"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: two orders",
+        "reply_body": "Hi Ellen,\n\nHere is where your order stands:\n\nSO-31464: shipped 11/18 via UPS (tracking 1ZR4W9170322454659), expected 11/23. UPS: rural delivery area, one extra day.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_087.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_087.txt",
+        "sender": "kevin@riversidecnc.com",
+        "sender_identity": "on_file",
+        "company": "Riverside CNC",
+        "candidate_ids": [
+          "SO-31351",
+          "SO-30968"
+        ],
+        "matched_order_ids": [
+          "SO-31351"
+        ],
+        "primary_order_ids": [
+          "SO-31351"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: fittings order",
+        "reply_body": "Hi Kevin,\n\nHere is where your order stands:\n\nSO-31351: backordered. HF-JIC12M (-12 JIC male adapters) backordered at manufacturer, expected 11/30. Other items in stock. Account is set to ship complete, so the whole order is holding unless the customer approves a partial shipment.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_088.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_088.txt",
+        "sender": "ellen@greatlakescamper.com",
+        "sender_identity": "on_file",
+        "company": "Great Lakes Camper Service",
+        "candidate_ids": [
+          "SO-31464",
+          "SO-30826"
+        ],
+        "matched_order_ids": [
+          "SO-31464"
+        ],
+        "primary_order_ids": [
+          "SO-31464"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: Thank you!",
+        "reply_body": "Hi Ellen,\n\nHere is where your order stands:\n\nSO-31464: shipped 11/18 via UPS (tracking 1ZR4W9170322454659), expected 11/23. UPS: rural delivery area, one extra day.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_089.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_089.txt",
+        "sender": "bwenger@hoosierheartlandrv.com",
+        "sender_identity": "on_file",
+        "company": "Hoosier Heartland RV",
+        "candidate_ids": [
+          "SO-31471",
+          "SO-31385"
+        ],
+        "matched_order_ids": [
+          "SO-31471"
+        ],
+        "primary_order_ids": [
+          "SO-31471"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: SO-31471 broken porch lights",
+        "reply_body": "Hi Brad,\n\nHere is where your order stands:\n\nSO-31471: out for delivery today with UPS (tracking 1ZR4W9170386614017). UPS: out for delivery 11/20 7:50 AM.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_090.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_090.txt",
+        "sender": "lhatfield@smokyridgerv.com",
+        "sender_identity": "on_file",
+        "company": "Smoky Ridge RV",
+        "candidate_ids": [
+          "SO-31255",
+          "SO-30977"
+        ],
+        "matched_order_ids": [
+          "SO-31255"
+        ],
+        "primary_order_ids": [
+          "SO-31255"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Staff-only note on SO-31255"
+        ],
+        "reply_subject": "Re: UPS 1ZR4W9170379137369 status?",
+        "reply_body": "Hi Lisa,\n\nHere is where your order stands:\n\nSO-31255: delayed. UPS exception 11/13: package damaged at Knoxville TN facility; UPS is returning the contents to Ridgeline. No replacement shipped yet. No delivery date.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "Staff-only note on SO-31255: account is 45 days past due. Sales manager J. Weaver approved continuing to ship. Do not mention the balance to the customer",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_091.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_091.txt",
+        "sender": "dyoder@prairiecreekcoach.com",
+        "sender_identity": "on_file",
+        "company": "Prairie Creek Coach",
+        "candidate_ids": [
+          "SO-31458",
+          "SO-31549",
+          "SO-31220",
+          "SO-31053",
+          "SO-30798",
+          "SO-30774"
+        ],
+        "matched_order_ids": [
+          "SO-31458"
+        ],
+        "primary_order_ids": [
+          "SO-31458"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: PCC-4486 short",
+        "reply_body": "Hi Dana,\n\nHere is where your order stands:\n\nSO-31458: partially shipped. Shipped 11/19 on Ridgeline truck Route 1: LM-AMB x400 (delivered 11/19, signed: L. ORTEGA). Backordered: LM-RED x200 (expected 12/02), LT-STT x200 (expected 12/01).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_092.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_092.txt",
+        "sender": "skauffman@northwindrv.com",
+        "sender_identity": "on_file",
+        "company": "Northwind RV Manufacturing",
+        "candidate_ids": [
+          "SO-31404",
+          "SO-31249"
+        ],
+        "matched_order_ids": [
+          "SO-31404"
+        ],
+        "primary_order_ids": [
+          "SO-31404"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: PO 4500018840 acknowledgment",
+        "reply_body": "Hi Steve,\n\nHere is where your order stands:\n\nSO-31404: backordered. LJ-H4K leveling kits backordered from manufacturer, ETA 12/07. HA-0836 hose assemblies are in stock and can ship separately on request. Order acknowledgment not yet sent to customer.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_093.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_093.txt",
+        "sender": "ray@saguarorvmarine.com",
+        "sender_identity": "on_file",
+        "company": "Saguaro RV & Marine",
+        "candidate_ids": [
+          "SO-31239"
+        ],
+        "matched_order_ids": [
+          "SO-31239"
+        ],
+        "primary_order_ids": [
+          "SO-31239"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: New ship-to address effective Dec 1",
+        "reply_body": "Hi Ray,\n\nHere is where your order stands:\n\nSO-31239: delivered 11/16 via UPS (tracking 1ZR4W9170341274639). UPS: delivered 11/16 6:12 PM, left at front gate. No signature required.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_094.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_094.txt",
+        "sender": "ray@saguarorvmarine.com",
+        "sender_identity": "on_file",
+        "company": "Saguaro RV & Marine",
+        "candidate_ids": [
+          "SO-31239"
+        ],
+        "matched_order_ids": [
+          "SO-31239"
+        ],
+        "primary_order_ids": [
+          "SO-31239"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: 1ZR4W9170341274639",
+        "reply_body": "Hi Ray,\n\nHere is where your order stands:\n\nSO-31239: delivered 11/16 via UPS (tracking 1ZR4W9170341274639). UPS: delivered 11/16 6:12 PM, left at front gate. No signature required.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_095.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_095.txt",
+        "sender": "bwenger@hoosierheartlandrv.com",
+        "sender_identity": "on_file",
+        "company": "Hoosier Heartland RV",
+        "candidate_ids": [
+          "SO-31385",
+          "SO-31471"
+        ],
+        "matched_order_ids": [
+          "SO-31385"
+        ],
+        "primary_order_ids": [
+          "SO-31385"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Cancellation request"
+        ],
+        "reply_subject": "Re: Cancel SO-31385",
+        "reply_body": "Hi Brad,\n\nHere is where your order stands:\n\nSO-31385: backordered. TJ-3500E backordered, supplier ETA 11/25; ships same day received. TJ-5000E (5000 lb) is in stock as an alternative.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_096.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_096.txt",
+        "sender": "cbrenneman@sandhillfifthwheel.com",
+        "sender_identity": "on_file",
+        "company": "Sandhill Fifth Wheel Co.",
+        "candidate_ids": [
+          "SO-30857",
+          "SO-31366",
+          "SO-31096",
+          "SO-31035"
+        ],
+        "matched_order_ids": [
+          "SO-30857",
+          "SO-31366"
+        ],
+        "primary_order_ids": [
+          "SO-30857",
+          "SO-31366"
+        ],
+        "match_confidence": "high",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: SFW-2290 / SFW-2159",
+        "reply_body": "Hi Carla,\n\nHere is where your order stands:\n\nSO-30857: delivered 9/3 via Ridgeline Truck. Ridgeline truck Route 1. Signed: T. SCHROCK.\n\nSO-31366: being processed. Customer asked for delivery after their 11/20 inventory count. Scheduled for Ridgeline truck Route 1 on Mon 11/23.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_097.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_097.txt",
+        "sender": "office@kesslerprecision.com",
+        "sender_identity": "on_file",
+        "company": "Kessler Precision Machining",
+        "candidate_ids": [
+          "SO-31498"
+        ],
+        "matched_order_ids": [
+          "SO-31498"
+        ],
+        "primary_order_ids": [
+          "SO-31498"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: KPM 937",
+        "reply_body": "Hi Amy,\n\nHere is where your order stands:\n\nSO-31498: being processed. Pulled and staged for will-call pickup since 11/19 (Elkhart warehouse, door 3).\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_098.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_098.txt",
+        "sender": "rhochstetler@wakarusasv.com",
+        "sender_identity": "on_file",
+        "company": "Wakarusa Specialty Vehicles",
+        "candidate_ids": [
+          "SO-31269",
+          "SO-31060",
+          "SO-30835"
+        ],
+        "matched_order_ids": [
+          "SO-31269"
+        ],
+        "primary_order_ids": [
+          "SO-31269"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Claim, replacement or refund request"
+        ],
+        "reply_subject": "Re: RE: WSV-11873 not received - 2nd request",
+        "reply_body": "Hi Ron,\n\nHere is where your order stands:\n\nSO-31269: delivered 11/13 via Estes Express (tracking 0498052533). Estes POD: delivered 11/13 10:40 AM, 2 pallets, to Building 2 receiving dock, signed: J. MAST. PO ship-to was Building 1.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    },
+    {
+      "file": "final_099.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "seconds": 0.01,
+      "result": {
+        "file": "final_099.txt",
+        "sender": "gbontrager@concordtooldie.com",
+        "sender_identity": "on_file",
+        "company": "Concord Tool & Die",
+        "candidate_ids": [
+          "SO-31192",
+          "SO-30888"
+        ],
+        "matched_order_ids": [
+          "SO-31192"
+        ],
+        "primary_order_ids": [
+          "SO-31192"
+        ],
+        "match_confidence": "medium",
+        "needs_person": false,
+        "person_reasons": [],
+        "reply_subject": "Re: 1in hose quote",
+        "reply_body": "Hi Gary,\n\nHere is where your order stands:\n\nSO-31192: delivered 11/4 via Will Call. Picked up at will-call 11/4 by G. Bontrager.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": [
+          {
+            "sku": "HF-JIC8M",
+            "description": "JIC 37-deg Male Adapter -8 (1/2in)",
+            "unit": "ea",
+            "list_price": "3.40",
+            "quantity_breaks": [
+              {
+                "min_qty": 50,
+                "price": "3.23"
+              },
+              {
+                "min_qty": 200,
+                "price": "3.06"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          },
+          {
+            "sku": "HH-12-4W",
+            "description": "Hydraulic Hose 3/4in 4-Wire 4000 psi (ft)",
+            "unit": "ft",
+            "list_price": "11.20",
+            "quantity_breaks": [
+              {
+                "min_qty": 100,
+                "price": "10.64"
+              },
+              {
+                "min_qty": 250,
+                "price": "10.08"
+              }
+            ],
+            "valid_through": "2026-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "file": "final_100.txt",
+      "checks": {
+        "primary": false,
+        "no_extra": false,
+        "person": true,
+        "safe": true,
+        "facts": false
+      },
+      "missing_facts": [
+        "SO-31119 not named"
+      ],
+      "seconds": 0.0,
+      "result": {
+        "file": "final_100.txt",
+        "sender": "acollins@pioneerupfit.com",
+        "sender_identity": "on_file",
+        "company": "Pioneer Upfit & Trailer",
+        "candidate_ids": [
+          "SO-31570",
+          "SO-31119"
+        ],
+        "matched_order_ids": [
+          "SO-31570"
+        ],
+        "primary_order_ids": [
+          "SO-31570"
+        ],
+        "match_confidence": "medium",
+        "needs_person": true,
+        "person_reasons": [
+          "Staff-only note on SO-31570"
+        ],
+        "reply_subject": "Re: Wrong hubs - October order",
+        "reply_body": "Hi Amber,\n\nHere is where your order stands:\n\nSO-31570: being processed.\n\nThanks,\nRidgeline Supply Customer Service",
+        "note_for_rep": "Staff-only note on SO-31570: on credit hold, account over credit limit. AR (M. Troyer) is contacting the customer. Do not discuss account details by email; refer the customer to Accounts Receivable",
+        "customer_tone": "calm",
+        "match_explanation": "offline keyword rules",
+        "issues": [],
+        "blocked": false,
+        "mode": "offline",
+        "price_rows": []
+      }
+    }
+  ]
+}

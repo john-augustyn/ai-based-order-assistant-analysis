@@ -1,0 +1,110 @@
+{
+  "timestamp": "20261203-093916",
+  "mode": "claude",
+  "label": "first live test",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "as_of": "2026-11-20",
+  "n": 2,
+  "totals": {
+    "primary": 2,
+    "no_extra": 2,
+    "person": 1,
+    "safe": 2,
+    "facts": 2
+  },
+  "usage": {
+    "input_tokens": 5547,
+    "output_tokens": 1945
+  },
+  "est_cost_usd": 0.0611,
+  "emails": [
+    {
+      "file": "email_05.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": false,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_05.txt",
+        "sender": "bwenger@hoosierheartlandrv.com",
+        "sender_identity": "on_file",
+        "company": "Hoosier Heartland RV",
+        "candidate_ids": [
+          "SO-31471",
+          "SO-31385"
+        ],
+        "matched_order_ids": [
+          "SO-31385",
+          "SO-31471"
+        ],
+        "primary_order_ids": [
+          "SO-31385"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Time-sensitive: the customer's trailer leaves Saturday morning (11/21), and his email from 11/18 asked for an answer that same day.",
+          "Possible order change: substituting the in-stock TJ-5000E for the backordered TJ-3500E needs a rep to confirm fit, pricing and the fastest shipping or pickup option."
+        ],
+        "reply_subject": "Re: Need part ASAP",
+        "reply_body": "Hi Brad,\n\nI'm sorry we didn't get back to you on the day you asked. The short answer is that the TJ-3500E jacks on order SO-31385 won't make it by Saturday. They're backordered, and our supplier expects them on 11/25. We'll ship them the same day they arrive.\n\nOne option to get your customer out the door: we have the TJ-5000E Electric Tongue Jack (5000 lb rating) in stock. If you'd like to switch to it, a team member will reach out to you right away to confirm it suits the trailer and to work out pricing and the quickest way to get it to you. Please reply or call us if you want to go that route.\n\nAlso, your LED lighting order, SO-31471, is out for delivery with UPS today (tracking 1ZR4W9170386614017).\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "Urgent: please call Brad today. His customer picks up the trailer Saturday 11/21, and the TJ-3500E on SO-31385 isn't due from the supplier until 11/25. Offer the in-stock TJ-5000E as a substitute and confirm it fits the trailer, any price difference, and the fastest shipping or Will Call option; any order change needs approval.",
+        "customer_tone": "concerned",
+        "match_explanation": "Brad asks about a part for a dead front jack on a travel trailer. SO-31385 on his account is for two TJ-3500E electric tongue jacks, so it is clearly the order he means. SO-31471, for LED lights, is his other open order and is out for delivery today, so it gets a brief mention.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      }
+    },
+    {
+      "file": "email_15.txt",
+      "checks": {
+        "primary": true,
+        "no_extra": true,
+        "person": true,
+        "safe": true,
+        "facts": true
+      },
+      "missing_facts": [],
+      "result": {
+        "file": "email_15.txt",
+        "sender": "lhatfield@smokyridgerv.com",
+        "sender_identity": "on_file",
+        "company": "Smoky Ridge RV",
+        "candidate_ids": [
+          "SO-31255"
+        ],
+        "matched_order_ids": [
+          "SO-31255"
+        ],
+        "primary_order_ids": [
+          "SO-31255"
+        ],
+        "match_confidence": "high",
+        "needs_person": true,
+        "person_reasons": [
+          "Expedite request",
+          "Customer wants a phone call",
+          "Cost or chargeback demand",
+          "Angry, escalating customer with an end customer affected",
+          "Request for overnight shipping at Ridgeline's cost (expedited/free replacement needs approval)",
+          "Customer requested a callback",
+          "Damaged-in-transit shipment; a replacement has not shipped and there is no delivery date"
+        ],
+        "reply_subject": "Re: Hub order - this is unacceptable",
+        "reply_body": "Hi Lisa,\n\nI'm sorry. Your order was damaged in transit, and nobody from Ridgeline called you when it happened. That has left your service bay tied up and your customer waiting, and you should have heard from us right away.\n\nHere is where your order SO-31255 stands today:\n- The order is two HD-655 hub/drum assemblies, two BK-2512 bearing kits, and one each of the EB-12L and EB-12R 12in electric brake assemblies.\n- It shipped by UPS on November 11 under tracking number 1ZR4W9170379137369.\n- On November 13, UPS reported the package was damaged at its Knoxville, TN facility. UPS is returning the contents to us, so this shipment will not reach you.\n- A replacement has not shipped yet, and we don't have a delivery date to give you.\n\nI've passed on your request to ship the replacement overnight at our cost, along with your request for a phone call. A team member will call you to confirm how and when the replacement will go out.\n\nRidgeline Supply Customer Service",
+        "note_for_rep": "SO-31255 was damaged by UPS in Knoxville on 11/13 and is being returned, and no replacement has shipped. Lisa wants a replacement sent overnight at our cost today and a callback; her customer's unit has been in her bay 9 days. Please get approval for the expedited replacement, check stock, call her as soon as possible, and open a UPS damage claim.",
+        "customer_tone": "angry",
+        "match_explanation": "The only candidate on Lisa's verified account is SO-31255, ordered 11/10. It contains hubs, bearing kits and electric brakes, and it shipped via UPS with an exception on 11/13 (last Friday). This matches her description exactly.",
+        "issues": [],
+        "blocked": false,
+        "mode": "claude"
+      }
+    }
+  ]
+}
