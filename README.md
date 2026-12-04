@@ -5,6 +5,10 @@ Ridgeline is an industrial distributor in Elkhart, Indiana. It sells RV and trai
 hydraulic fittings and hose, fasteners, and shop supplies to RV dealers, RV plants and
 machine shops.
 
+An AI assistant that drafts replies to "where's my order?" emails for Ridgeline Supply, a simulated industrial distributor. It never sends anything itself. Plain code matches each email to the sender's own orders and applies the business rules, Claude drafts the reply, and safety checks block any draft that names another customer's order or repeats staff-only notes. Requests that need judgment go to a person with the reason stated: claims, credits, cancellations, call requests and unverified senders.
+
+It was tested in two rounds. Each round used 100 emails written by a separate AI agent and labeled by hand, the business rules were set before any test run, and no changes were tuned to the test set. v2 picked the right order 94% of the time, passed every safety check, and routed all 15 adversarial emails to a person. In a blind review of 30 v2 drafts, the business owner rated every one "send as is". A draft costs about 3 cents and takes about 5.5 seconds. The repo includes the code, data, answer keys, every evaluation run, and a proposal for an 8-week shadow-mode pilot on real email.
+
 **Status:** sample data and a first version of the assistant are built. The assistant
 drafts replies for a person to review; it never sends anything.
 
